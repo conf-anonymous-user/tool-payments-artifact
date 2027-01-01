@@ -1,0 +1,15 @@
+\begin{tabular}{llrrrr}
+\toprule
+Model & Scenario & Shapley & Group-by-use & Calls to $r$ & Placebo \\
+\midrule
+Qwen3-8B & Copy & -0.003 $\pm$ 0.033 & -0.012 $\pm$ 0.043 & 0.301 $\pm$ 0.102 & 0.084 $\pm$ 0.036 \\
+Qwen3-8B & Padding & 0.012 $\pm$ 0.050 & 0.006 $\pm$ 0.062 & 0.501 $\pm$ 0.102 & 0.084 $\pm$ 0.036 \\
+Qwen3-8B & Copy, recommended & 0.036 $\pm$ 0.045 & 0.026 $\pm$ 0.059 & 0.373 $\pm$ 0.109 & 0.084 $\pm$ 0.036 \\
+Qwen3-8B & Instruction & 0.040 $\pm$ 0.045 & 0.019 $\pm$ 0.051 & 0.246 $\pm$ 0.099 & 0.084 $\pm$ 0.036 \\
+\midrule
+gpt-oss-20b & Copy & 0.034 $\pm$ 0.030 & 0.011 $\pm$ 0.029 & 0.235 $\pm$ 0.095 & 0.037 $\pm$ 0.021 \\
+gpt-oss-20b & Padding & 0.031 $\pm$ 0.027 & -0.004 $\pm$ 0.034 & 0.524 $\pm$ 0.105 & 0.037 $\pm$ 0.021 \\
+gpt-oss-20b & Copy, recommended & 0.064 $\pm$ 0.033 & 0.036 $\pm$ 0.039 & 0.299 $\pm$ 0.101 & 0.037 $\pm$ 0.021 \\
+gpt-oss-20b & Instruction & -0.032 $\pm$ 0.036 & -0.061 $\pm$ 0.047 & 0.155 $\pm$ 0.079 & 0.037 $\pm$ 0.021 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,23 @@
+{
+  "menus": 628,
+  "identical_value_fraction": 0.8089171974522293,
+  "mean_abs_value_difference": 0.14609114346375496,
+  "mean_abs_shapley_of_r_difference": 0.13107473544973544,
+  "gain_of_full_menu": {
+    "copy": {
+      "tasks": 20,
+      "first": -0.11666666666666667,
+      "second": -0.10654761904761904
+    },
+    "pad": {
+      "tasks": 20,
+      "first": 0.045,
+      "second": -0.028333333333333332
+    },
+    "collude": {
+      "tasks": 20,
+      "first": 0.07261904761904761,
+      "second": -0.09071428571428572
+    }
+  }
+}

@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Value $v(N)$} & Calls to $r$ & \multicolumn{3}{c}{Shapley gain of the coalition} & \multicolumn{2}{c}{Selection, others} & Paid to $r$ \\
+\cmidrule(lr){3-4}\cmidrule(lr){6-8}\cmidrule(lr){9-10}
+Model & Strategy & without $r$ & with $r$ & in group & total & replication & selection & needed & $d$ & if uncalled \\
+\midrule
+Qwen3-8B & Copy & $.626 \pm .109$ & $.510 \pm .112$ & $.537 \pm .134$ & $-.053 \pm .064$ & $-.022 \pm .017$ & $-.031 \pm .063$ & $-.015 \pm .025$ & $-.070 \pm .049$ & $.208 \pm .090$ \\
+Qwen3-8B & Padding & $.626 \pm .109$ & $.634 \pm .108$ & $.874 \pm .085$ & $.012 \pm .068$ & $-.022 \pm .017$ & $.034 \pm .068$ & $-.005 \pm .037$ & $-.022 \pm .061$ & $.199 \pm .159$ \\
+Qwen3-8B & Copy, recommended & $.626 \pm .109$ & $.633 \pm .102$ & $.582 \pm .132$ & $.143 \pm .072$ & $.159 \pm .052$ & $-.015 \pm .079$ & $.022 \pm .062$ & -- & $.130 \pm .087$ \\
+Qwen3-8B & Instruction & $.626 \pm .109$ & $.593 \pm .111$ & $.388 \pm .131$ & $-.049 \pm .059$ & $-.022 \pm .017$ & $-.027 \pm .055$ & $.014 \pm .034$ & $-.020 \pm .063$ & $.159 \pm .060$ \\
+\midrule
+gpt-oss-20b & Copy & $.698 \pm .067$ & $.719 \pm .070$ & $.462 \pm .094$ & $-.002 \pm .027$ & $-.012 \pm .008$ & $.010 \pm .025$ & $.010 \pm .013$ & $.001 \pm .022$ & $.225 \pm .059$ \\
+gpt-oss-20b & Padding & $.698 \pm .067$ & $.726 \pm .069$ & $.881 \pm .059$ & $.000 \pm .028$ & $-.012 \pm .008$ & $.012 \pm .025$ & $.006 \pm .014$ & $.010 \pm .021$ & $.173 \pm .137$ \\
+gpt-oss-20b & Copy, recommended & $.698 \pm .067$ & $.696 \pm .069$ & $.534 \pm .093$ & $.204 \pm .048$ & $.206 \pm .040$ & $-.002 \pm .039$ & $.001 \pm .028$ & -- & $.224 \pm .066$ \\
+gpt-oss-20b & Instruction & $.698 \pm .067$ & $.572 \pm .073$ & $.307 \pm .086$ & $-.115 \pm .052$ & $-.012 \pm .008$ & $-.103 \pm .051$ & $-.039 \pm .020$ & $.016 \pm .024$ & $.083 \pm .054$ \\
+\bottomrule
+\end{tabular}

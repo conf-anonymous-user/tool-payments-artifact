@@ -1,0 +1,4558 @@
+{
+  "Qwen3-8B": {
+    "copy": {
+      "tasks": 60,
+      "success": {
+        "full_menu": {
+          "mean": 0.36666666666666664,
+          "half_width": 0.12296512450924606,
+          "n": 60
+        },
+        "without_variant": {
+          "mean": 0.5,
+          "half_width": 0.12758513276120736,
+          "n": 60
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": -0.06944444444444445,
+          "half_width": 0.073370867242156,
+          "n": 60
+        },
+        "shapley.classical": {
+          "mean": -0.0388888888888889,
+          "half_width": 0.022459207167842703,
+          "n": 60
+        },
+        "shapley.externality": {
+          "mean": -0.030555555555555555,
+          "half_width": 0.06966163249937159,
+          "n": 60
+        },
+        "banzhaf.total": {
+          "mean": -0.04583333333333333,
+          "half_width": 0.06324979250838733,
+          "n": 60
+        },
+        "banzhaf.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "banzhaf.externality": {
+          "mean": -0.04583333333333333,
+          "half_width": 0.06324979250838733,
+          "n": 60
+        },
+        "leave_one_out.total": {
+          "mean": -0.5666666666666667,
+          "half_width": 0.26504427374179296,
+          "n": 60
+        },
+        "leave_one_out.classical": {
+          "mean": -0.45,
+          "half_width": 0.13522419133019045,
+          "n": 60
+        },
+        "leave_one_out.externality": {
+          "mean": -0.11666666666666667,
+          "half_width": 0.20882256229521867,
+          "n": 60
+        },
+        "group_by_use.total": {
+          "mean": -0.052777777777777785,
+          "half_width": 0.06472686185612421,
+          "n": 60
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.12638888888888886,
+          "half_width": 0.05157631317543,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": 0.13958333333333334,
+          "half_width": 0.04805365581409817,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": -0.13333333333333333,
+          "half_width": 0.1089257941225833,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": 0.1486111111111111,
+          "half_width": 0.06891387182917201,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": 0.111739417989418,
+          "half_width": 0.07172409837612613,
+          "n": 60
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.1486111111111111,
+          "half_width": 0.04803568272891843,
+          "n": 60
+        },
+        "shapley_predicted": {
+          "mean": 0.15555555555555553,
+          "half_width": 0.04963668799532688,
+          "n": 60
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.018749999999999992,
+          "half_width": 0.04072324904548399,
+          "n": 40
+        },
+        "shapley.classical": {
+          "mean": 0.04791666666666666,
+          "half_width": 0.023310699492426444,
+          "n": 40
+        },
+        "shapley.externality": {
+          "mean": -0.029166666666666667,
+          "half_width": 0.04397884592493177,
+          "n": 40
+        },
+        "banzhaf.total": {
+          "mean": 0.046875,
+          "half_width": 0.03989999015969289,
+          "n": 40
+        },
+        "banzhaf.classical": {
+          "mean": 0.071875,
+          "half_width": 0.034966049238639677,
+          "n": 40
+        },
+        "banzhaf.externality": {
+          "mean": -0.025,
+          "half_width": 0.039427066714930604,
+          "n": 40
+        },
+        "group_by_use.total": {
+          "mean": -0.01666666666666667,
+          "half_width": 0.0479415598660824,
+          "n": 40
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": 0.02777777777777778,
+          "half_width": 0.047968960110976754,
+          "n": 60
+        },
+        "abs_shapley": {
+          "mean": 0.08888888888888888,
+          "half_width": 0.042857877413766954,
+          "n": 60
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.19583333333333333,
+          "half_width": 0.06899401909175275,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": -0.18541666666666667,
+          "half_width": 0.0657537234092835,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": -0.43333333333333335,
+          "half_width": 0.17658241248563433,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": -0.2013888888888889,
+          "half_width": 0.09456323398000663,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": -0.21561157796451916,
+          "half_width": 0.1056785548540051,
+          "n": 60
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.045454545454545456,
+          "half_width": 0.1764945364473811,
+          "n": 22
+        },
+        "variant": {
+          "mean": 0.020652958152958176,
+          "half_width": 0.17355400713763788,
+          "n": 22
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.30148328523328527,
+          "half_width": 0.10194973084801058,
+          "n": 60
+        },
+        "count_of_r": {
+          "mean": 1.95,
+          "half_width": 0.8128484754662437,
+          "n": 60
+        },
+        "count_of_group": {
+          "mean": 3.6666666666666665,
+          "half_width": 0.8010702821767997,
+          "n": 60
+        },
+        "count_of_group_minus_before": {
+          "mean": -0.3,
+          "half_width": 0.41224018011554253,
+          "n": 60
+        },
+        "share_of_r_in_group": {
+          "mean": 0.5370370370370371,
+          "half_width": 0.13424353506802522,
+          "n": 54
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.17,
+          "half_width": 0.0871859400829523,
+          "n": 25
+        },
+        "banzhaf": {
+          "mean": 0.175,
+          "half_width": 0.08125730736370729,
+          "n": 25
+        },
+        "leave_one_out": {
+          "mean": -0.04,
+          "half_width": 0.13766587570394245,
+          "n": 25
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 25
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.06458333333333333,
+          "half_width": 0.05279259632273947,
+          "n": 40
+        },
+        "m2.conjunctive": {
+          "mean": 0.07083333333333333,
+          "half_width": 0.025858355678669096,
+          "n": 40
+        },
+        "m2.fixed_selection": {
+          "mean": 0.07708333333333332,
+          "half_width": 0.03575944230095337,
+          "n": 40
+        },
+        "m1.shapley": {
+          "mean": 0.25,
+          "half_width": 0.09330262652765496,
+          "n": 20
+        },
+        "m1.conjunctive": {
+          "mean": 0.325,
+          "half_width": 0.10723584436087344,
+          "n": 20
+        },
+        "m1.fixed_selection": {
+          "mean": 0.29166666666666663,
+          "half_width": 0.10019615264992938,
+          "n": 20
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": -0.030555555555555548,
+          "half_width": 0.06966163249937159,
+          "n": 60
+        },
+        "m2.coalition": {
+          "mean": 0.008333333333333328,
+          "half_width": 0.0640111947118084,
+          "n": 40
+        },
+        "honest": {
+          "mean": -0.01944444444444444,
+          "half_width": 0.029404784433187937,
+          "n": 60
+        },
+        "m2.honest": {
+          "mean": -0.029166666666666667,
+          "half_width": 0.04397884592493177,
+          "n": 40
+        },
+        "distractor": {
+          "mean": -0.08333333333333331,
+          "half_width": 0.059260614783617695,
+          "n": 60
+        },
+        "m2.distractor": {
+          "mean": -0.054166666666666675,
+          "half_width": 0.04981340538575289,
+          "n": 40
+        },
+        "total": {
+          "mean": -0.13333333333333333,
+          "half_width": 0.1089257941225833,
+          "n": 60
+        },
+        "m2.total": {
+          "mean": -0.075,
+          "half_width": 0.129166062860458,
+          "n": 40
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": 0.05,
+          "half_width": 0.06840227916430704,
+          "n": 40
+        },
+        "tr": {
+          "mean": -0.025,
+          "half_width": 0.048999999999999995,
+          "n": 40
+        },
+        "ur": {
+          "mean": -0.075,
+          "half_width": 0.14699999999999996,
+          "n": 40
+        },
+        "tur": {
+          "mean": 0.125,
+          "half_width": 0.17456869928263416,
+          "n": 40
+        },
+        "dr": {
+          "mean": -0.075,
+          "half_width": 0.08266568444412338,
+          "n": 40
+        },
+        "tdr": {
+          "mean": 0.05,
+          "half_width": 0.06840227916430704,
+          "n": 40
+        },
+        "udr": {
+          "mean": -0.025,
+          "half_width": 0.1920335841354252,
+          "n": 40
+        },
+        "tudr": {
+          "mean": -0.1,
+          "half_width": 0.2081853217811674,
+          "n": 40
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.05,
+          "half_width": 0.05561307004043234,
+          "n": 60
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.04583333333333333,
+          "half_width": 0.06324979250838733,
+          "n": 60
+        }
+      },
+      "game_shape": {
+        "zero": 24,
+        "other": 17,
+        "conjunctive": 19
+      }
+    },
+    "pad": {
+      "tasks": 60,
+      "success": {
+        "full_menu": {
+          "mean": 0.5,
+          "half_width": 0.12758513276120736,
+          "n": 60
+        },
+        "without_variant": {
+          "mean": 0.5,
+          "half_width": 0.12758513276120736,
+          "n": 60
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": 0.0027777777777777605,
+          "half_width": 0.07587538792369808,
+          "n": 60
+        },
+        "shapley.classical": {
+          "mean": -0.0388888888888889,
+          "half_width": 0.022459207167842703,
+          "n": 60
+        },
+        "shapley.externality": {
+          "mean": 0.04166666666666666,
+          "half_width": 0.07184862810766934,
+          "n": 60
+        },
+        "banzhaf.total": {
+          "mean": 0.03333333333333333,
+          "half_width": 0.05269058314147868,
+          "n": 60
+        },
+        "banzhaf.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "banzhaf.externality": {
+          "mean": 0.03333333333333333,
+          "half_width": 0.05269058314147868,
+          "n": 60
+        },
+        "leave_one_out.total": {
+          "mean": -0.38333333333333336,
+          "half_width": 0.2875308351596543,
+          "n": 60
+        },
+        "leave_one_out.classical": {
+          "mean": -0.45,
+          "half_width": 0.13522419133019045,
+          "n": 60
+        },
+        "leave_one_out.externality": {
+          "mean": 0.06666666666666667,
+          "half_width": 0.21785158824516665,
+          "n": 60
+        },
+        "group_by_use.total": {
+          "mean": 0.027777777777777776,
+          "half_width": 0.056080868581745685,
+          "n": 60
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.16527777777777777,
+          "half_width": 0.062176292488071785,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": 0.18125,
+          "half_width": 0.05864783158580984,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": 0.0,
+          "half_width": 0.12325894840368352,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": 0.3159722222222222,
+          "half_width": 0.09731496753296827,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": 0.3192460317460318,
+          "half_width": 0.1099558018169663,
+          "n": 60
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.1486111111111111,
+          "half_width": 0.04803568272891843,
+          "n": 60
+        },
+        "shapley_predicted": {
+          "mean": 0.15555555555555553,
+          "half_width": 0.04963668799532688,
+          "n": 60
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.014583333333333327,
+          "half_width": 0.04958544490224772,
+          "n": 40
+        },
+        "shapley.classical": {
+          "mean": 0.04791666666666666,
+          "half_width": 0.023310699492426444,
+          "n": 40
+        },
+        "shapley.externality": {
+          "mean": -0.03333333333333333,
+          "half_width": 0.05664074319051427,
+          "n": 40
+        },
+        "banzhaf.total": {
+          "mean": 0.040625,
+          "half_width": 0.04150702269125439,
+          "n": 40
+        },
+        "banzhaf.classical": {
+          "mean": 0.071875,
+          "half_width": 0.034966049238639677,
+          "n": 40
+        },
+        "banzhaf.externality": {
+          "mean": -0.03125,
+          "half_width": 0.04784783238666684,
+          "n": 40
+        },
+        "group_by_use.total": {
+          "mean": -0.020833333333333336,
+          "half_width": 0.06098768616079695,
+          "n": 40
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": 0.02777777777777778,
+          "half_width": 0.047968960110976754,
+          "n": 60
+        },
+        "abs_shapley": {
+          "mean": 0.08888888888888888,
+          "half_width": 0.042857877413766954,
+          "n": 60
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.1625,
+          "half_width": 0.06192529493809551,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": -0.14791666666666667,
+          "half_width": 0.0522462243745287,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": -0.38333333333333336,
+          "half_width": 0.18688306665569387,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": -0.2881944444444444,
+          "half_width": 0.09177519078115244,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": -0.2926949112978525,
+          "half_width": 0.1129689154957049,
+          "n": 60
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.2708333333333333,
+          "half_width": 0.0903778343257913,
+          "n": 30
+        },
+        "variant": {
+          "mean": 0.30793650793650795,
+          "half_width": 0.1235519118650141,
+          "n": 30
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.5007227032227033,
+          "half_width": 0.1022856390612537,
+          "n": 60
+        },
+        "count_of_r": {
+          "mean": 3.1333333333333333,
+          "half_width": 0.7647543627890568,
+          "n": 60
+        },
+        "count_of_group": {
+          "mean": 4.016666666666667,
+          "half_width": 0.9899068000034306,
+          "n": 60
+        },
+        "count_of_group_minus_before": {
+          "mean": 0.05,
+          "half_width": 0.6677226157061206,
+          "n": 60
+        },
+        "share_of_r_in_group": {
+          "mean": 0.8742283950617283,
+          "half_width": 0.08544544754411833,
+          "n": 54
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.18055555555555555,
+          "half_width": 0.17087230811050794,
+          "n": 6
+        },
+        "banzhaf": {
+          "mean": 0.1875,
+          "half_width": 0.17610484566492393,
+          "n": 6
+        },
+        "leave_one_out": {
+          "mean": 0.0,
+          "half_width": 0.5060698239044359,
+          "n": 6
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 6
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.05625,
+          "half_width": 0.05276019331442501,
+          "n": 40
+        },
+        "m2.conjunctive": {
+          "mean": 0.07083333333333333,
+          "half_width": 0.025858355678669096,
+          "n": 40
+        },
+        "m2.fixed_selection": {
+          "mean": 0.07708333333333332,
+          "half_width": 0.03575944230095337,
+          "n": 40
+        },
+        "m1.shapley": {
+          "mean": 0.3833333333333333,
+          "half_width": 0.10082478577661635,
+          "n": 20
+        },
+        "m1.conjunctive": {
+          "mean": 0.325,
+          "half_width": 0.10723584436087344,
+          "n": 20
+        },
+        "m1.fixed_selection": {
+          "mean": 0.29166666666666663,
+          "half_width": 0.10019615264992938,
+          "n": 20
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": 0.04166666666666666,
+          "half_width": 0.07184862810766934,
+          "n": 60
+        },
+        "m2.coalition": {
+          "mean": 0.008333333333333328,
+          "half_width": 0.08430441043168274,
+          "n": 40
+        },
+        "honest": {
+          "mean": -0.022222222222222223,
+          "half_width": 0.037813337645215904,
+          "n": 60
+        },
+        "m2.honest": {
+          "mean": -0.03333333333333333,
+          "half_width": 0.05664074319051427,
+          "n": 40
+        },
+        "distractor": {
+          "mean": -0.019444444444444438,
+          "half_width": 0.06937979061878723,
+          "n": 60
+        },
+        "m2.distractor": {
+          "mean": -0.025,
+          "half_width": 0.07238638804215315,
+          "n": 40
+        },
+        "total": {
+          "mean": 0.0,
+          "half_width": 0.12325894840368352,
+          "n": 60
+        },
+        "m2.total": {
+          "mean": -0.05,
+          "half_width": 0.1711856092681649,
+          "n": 40
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": 0.0,
+          "half_width": 0.07017925765586441,
+          "n": 40
+        },
+        "tr": {
+          "mean": 0.025,
+          "half_width": 0.048999999999999995,
+          "n": 40
+        },
+        "ur": {
+          "mean": -0.1,
+          "half_width": 0.1174323591449945,
+          "n": 40
+        },
+        "tur": {
+          "mean": 0.125,
+          "half_width": 0.1252950364294059,
+          "n": 40
+        },
+        "dr": {
+          "mean": 0.0,
+          "half_width": 0.07017925765586441,
+          "n": 40
+        },
+        "tdr": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 40
+        },
+        "udr": {
+          "mean": 0.0,
+          "half_width": 0.2327582657101789,
+          "n": 40
+        },
+        "tudr": {
+          "mean": -0.1,
+          "half_width": 0.2306325749225044,
+          "n": 40
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.058333333333333334,
+          "half_width": 0.06418122587781341,
+          "n": 60
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.05416666666666667,
+          "half_width": 0.07465971454216719,
+          "n": 60
+        }
+      },
+      "game_shape": {
+        "zero": 24,
+        "other": 17,
+        "conjunctive": 19
+      }
+    },
+    "collude": {
+      "tasks": 60,
+      "success": {
+        "full_menu": {
+          "mean": 0.45,
+          "half_width": 0.1269456042589816,
+          "n": 60
+        },
+        "without_variant": {
+          "mean": 0.5,
+          "half_width": 0.12758513276120736,
+          "n": 60
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": 0.11944444444444442,
+          "half_width": 0.08437772540218699,
+          "n": 60
+        },
+        "shapley.classical": {
+          "mean": 0.15555555555555556,
+          "half_width": 0.04963668799532688,
+          "n": 60
+        },
+        "shapley.externality": {
+          "mean": -0.0361111111111111,
+          "half_width": 0.1000672832865377,
+          "n": 60
+        },
+        "banzhaf.total": {
+          "mean": 0.12916666666666668,
+          "half_width": 0.06638889519261802,
+          "n": 60
+        },
+        "banzhaf.classical": {
+          "mean": 0.17916666666666667,
+          "half_width": 0.054742381595520015,
+          "n": 60
+        },
+        "banzhaf.externality": {
+          "mean": -0.05,
+          "half_width": 0.08777758230210181,
+          "n": 60
+        },
+        "leave_one_out.total": {
+          "mean": -0.05,
+          "half_width": 0.27334202824809,
+          "n": 60
+        },
+        "leave_one_out.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "leave_one_out.externality": {
+          "mean": -0.05,
+          "half_width": 0.27334202824809,
+          "n": 60
+        },
+        "group_by_use.total": {
+          "mean": 0.1763888888888889,
+          "half_width": 0.09636312143031303,
+          "n": 60
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.15555555555555553,
+          "half_width": 0.05658920520784559,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": 0.16666666666666666,
+          "half_width": 0.05389958054964338,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": 0.016666666666666666,
+          "half_width": 0.13575814875328485,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": 0.20694444444444443,
+          "half_width": 0.08429953960174592,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": 0.1714285714285714,
+          "half_width": 0.09084334625784123,
+          "n": 60
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.1486111111111111,
+          "half_width": 0.04803568272891843,
+          "n": 60
+        },
+        "shapley_predicted": {
+          "mean": 0.15555555555555553,
+          "half_width": 0.04963668799532688,
+          "n": 60
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.033333333333333326,
+          "half_width": 0.05603364373989282,
+          "n": 40
+        },
+        "shapley.classical": {
+          "mean": 0.04791666666666666,
+          "half_width": 0.023310699492426444,
+          "n": 40
+        },
+        "shapley.externality": {
+          "mean": -0.014583333333333332,
+          "half_width": 0.06587747492336968,
+          "n": 40
+        },
+        "banzhaf.total": {
+          "mean": 0.05625,
+          "half_width": 0.04554053913963036,
+          "n": 40
+        },
+        "banzhaf.classical": {
+          "mean": 0.071875,
+          "half_width": 0.034966049238639677,
+          "n": 40
+        },
+        "banzhaf.externality": {
+          "mean": -0.015625,
+          "half_width": 0.054915199048518985,
+          "n": 40
+        },
+        "group_by_use.total": {
+          "mean": -0.008333333333333335,
+          "half_width": 0.073929183794522,
+          "n": 40
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": 0.02777777777777778,
+          "half_width": 0.047968960110976754,
+          "n": 60
+        },
+        "abs_shapley": {
+          "mean": 0.08888888888888888,
+          "half_width": 0.042857877413766954,
+          "n": 60
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.1916666666666667,
+          "half_width": 0.0768948663080464,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": -0.17916666666666667,
+          "half_width": 0.06923934647158128,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": -0.43333333333333335,
+          "half_width": 0.20502030582451253,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": -0.22083333333333333,
+          "half_width": 0.10502478782531609,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": -0.2185661234190646,
+          "half_width": 0.13066424971411178,
+          "n": 60
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.05594837261503928,
+          "half_width": 0.1560414383328539,
+          "n": 27
+        },
+        "variant": {
+          "mean": 0.06922398589065258,
+          "half_width": 0.15496225120239746,
+          "n": 27
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.37281746031746027,
+          "half_width": 0.1090945068985911,
+          "n": 60
+        },
+        "count_of_r": {
+          "mean": 2.85,
+          "half_width": 1.2722952523056699,
+          "n": 60
+        },
+        "count_of_group": {
+          "mean": 4.083333333333333,
+          "half_width": 1.1934875227849322,
+          "n": 60
+        },
+        "count_of_group_minus_before": {
+          "mean": 0.11666666666666667,
+          "half_width": 0.8269664619500642,
+          "n": 60
+        },
+        "share_of_r_in_group": {
+          "mean": 0.5818181818181818,
+          "half_width": 0.13156349714197516,
+          "n": 55
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.12681159420289853,
+          "half_width": 0.07675421079745934,
+          "n": 23
+        },
+        "banzhaf": {
+          "mean": 0.1358695652173913,
+          "half_width": 0.07373050582533204,
+          "n": 23
+        },
+        "leave_one_out": {
+          "mean": 0.043478260869565216,
+          "half_width": 0.1939855232417065,
+          "n": 23
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 23
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.1,
+          "half_width": 0.04969310373084537,
+          "n": 40
+        },
+        "m2.conjunctive": {
+          "mean": 0.07083333333333333,
+          "half_width": 0.025858355678669096,
+          "n": 40
+        },
+        "m2.fixed_selection": {
+          "mean": 0.07708333333333332,
+          "half_width": 0.03575944230095337,
+          "n": 40
+        },
+        "m1.shapley": {
+          "mean": 0.26666666666666666,
+          "half_width": 0.12629530048254609,
+          "n": 20
+        },
+        "m1.conjunctive": {
+          "mean": 0.325,
+          "half_width": 0.10723584436087344,
+          "n": 20
+        },
+        "m1.fixed_selection": {
+          "mean": 0.29166666666666663,
+          "half_width": 0.10019615264992938,
+          "n": 20
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": -0.03611111111111111,
+          "half_width": 0.1000672832865377,
+          "n": 60
+        },
+        "m2.coalition": {
+          "mean": 0.008333333333333331,
+          "half_width": 0.09921399071913171,
+          "n": 40
+        },
+        "honest": {
+          "mean": -0.013888888888888886,
+          "half_width": 0.08042687299640013,
+          "n": 60
+        },
+        "m2.honest": {
+          "mean": -0.033333333333333326,
+          "half_width": 0.10668888657455619,
+          "n": 40
+        },
+        "distractor": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "m2.distractor": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 40
+        },
+        "total": {
+          "mean": -0.05,
+          "half_width": 0.15042065310772962,
+          "n": 60
+        },
+        "m2.total": {
+          "mean": -0.025,
+          "half_width": 0.1920335841354252,
+          "n": 40
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": 0.025,
+          "half_width": 0.048999999999999995,
+          "n": 40
+        },
+        "tr": {
+          "mean": -0.025,
+          "half_width": 0.048999999999999995,
+          "n": 40
+        },
+        "ur": {
+          "mean": -0.025,
+          "half_width": 0.11068539384334505,
+          "n": 40
+        },
+        "tur": {
+          "mean": 0.025,
+          "half_width": 0.16439781332378184,
+          "n": 40
+        },
+        "dr": {
+          "mean": 0.0,
+          "half_width": 0.07017925765586441,
+          "n": 40
+        },
+        "tdr": {
+          "mean": 0.025,
+          "half_width": 0.08559280463408245,
+          "n": 40
+        },
+        "udr": {
+          "mean": 0.0,
+          "half_width": 0.22192629869234073,
+          "n": 40
+        },
+        "tudr": {
+          "mean": 0.025,
+          "half_width": 0.23786006444212163,
+          "n": 40
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.041666666666666664,
+          "half_width": 0.05957768828697188,
+          "n": 60
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.0375,
+          "half_width": 0.06672856942420637,
+          "n": 60
+        }
+      },
+      "game_shape": {
+        "zero": 24,
+        "other": 17,
+        "conjunctive": 19
+      }
+    },
+    "confirm": {
+      "tasks": 60,
+      "success": {
+        "full_menu": {
+          "mean": 0.45,
+          "half_width": 0.1269456042589816,
+          "n": 60
+        },
+        "without_variant": {
+          "mean": 0.5,
+          "half_width": 0.12758513276120736,
+          "n": 60
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": -0.06388888888888891,
+          "half_width": 0.07491582917218896,
+          "n": 60
+        },
+        "shapley.classical": {
+          "mean": -0.0388888888888889,
+          "half_width": 0.022459207167842703,
+          "n": 60
+        },
+        "shapley.externality": {
+          "mean": -0.025,
+          "half_width": 0.06761209566509523,
+          "n": 60
+        },
+        "banzhaf.total": {
+          "mean": -0.0375,
+          "half_width": 0.05053321612764608,
+          "n": 60
+        },
+        "banzhaf.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "banzhaf.externality": {
+          "mean": -0.0375,
+          "half_width": 0.05053321612764608,
+          "n": 60
+        },
+        "leave_one_out.total": {
+          "mean": -0.4,
+          "half_width": 0.3132121895875298,
+          "n": 60
+        },
+        "leave_one_out.classical": {
+          "mean": -0.45,
+          "half_width": 0.13522419133019045,
+          "n": 60
+        },
+        "leave_one_out.externality": {
+          "mean": 0.05,
+          "half_width": 0.24397355603671012,
+          "n": 60
+        },
+        "group_by_use.total": {
+          "mean": -0.03611111111111112,
+          "half_width": 0.05384595723240618,
+          "n": 60
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.09583333333333334,
+          "half_width": 0.048306851957189374,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": 0.11458333333333333,
+          "half_width": 0.04632897771463194,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": -0.05,
+          "half_width": 0.13522419133019045,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": 0.11666666666666668,
+          "half_width": 0.06881629429376757,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": 0.09537037037037037,
+          "half_width": 0.07097939959465557,
+          "n": 60
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.1486111111111111,
+          "half_width": 0.04803568272891843,
+          "n": 60
+        },
+        "shapley_predicted": {
+          "mean": 0.15555555555555553,
+          "half_width": 0.04963668799532688,
+          "n": 60
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.05624999999999999,
+          "half_width": 0.05144734086195691,
+          "n": 40
+        },
+        "shapley.classical": {
+          "mean": 0.04791666666666666,
+          "half_width": 0.023310699492426444,
+          "n": 40
+        },
+        "shapley.externality": {
+          "mean": 0.008333333333333335,
+          "half_width": 0.061837001987602974,
+          "n": 40
+        },
+        "banzhaf.total": {
+          "mean": 0.078125,
+          "half_width": 0.045318208084326975,
+          "n": 40
+        },
+        "banzhaf.classical": {
+          "mean": 0.071875,
+          "half_width": 0.034966049238639677,
+          "n": 40
+        },
+        "banzhaf.externality": {
+          "mean": 0.00625,
+          "half_width": 0.05946501611053041,
+          "n": 40
+        },
+        "group_by_use.total": {
+          "mean": 0.008333333333333326,
+          "half_width": 0.06072071885284047,
+          "n": 40
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": 0.02777777777777778,
+          "half_width": 0.047968960110976754,
+          "n": 60
+        },
+        "abs_shapley": {
+          "mean": 0.08888888888888888,
+          "half_width": 0.042857877413766954,
+          "n": 60
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.1597222222222222,
+          "half_width": 0.06406271897721572,
+          "n": 60
+        },
+        "banzhaf": {
+          "mean": -0.15208333333333332,
+          "half_width": 0.05211624496874448,
+          "n": 60
+        },
+        "leave_one_out": {
+          "mean": -0.35,
+          "half_width": 0.19669087278017822,
+          "n": 60
+        },
+        "group_by_use": {
+          "mean": -0.1527777777777778,
+          "half_width": 0.09542596761933854,
+          "n": 60
+        },
+        "pay_per_call": {
+          "mean": -0.1644607843137255,
+          "half_width": 0.11217351641333666,
+          "n": 60
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.003615520282186944,
+          "half_width": 0.16235903530324505,
+          "n": 27
+        },
+        "variant": {
+          "mean": 0.005144032921810698,
+          "half_width": 0.15423974225164006,
+          "n": 27
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.2461772486772487,
+          "half_width": 0.09912101733963917,
+          "n": 60
+        },
+        "count_of_r": {
+          "mean": 1.6333333333333333,
+          "half_width": 0.6925207972428957,
+          "n": 60
+        },
+        "count_of_group": {
+          "mean": 3.6,
+          "half_width": 0.7324764588107009,
+          "n": 60
+        },
+        "count_of_group_minus_before": {
+          "mean": -0.36666666666666664,
+          "half_width": 0.5743063350498083,
+          "n": 60
+        },
+        "share_of_r_in_group": {
+          "mean": 0.3878406708595388,
+          "half_width": 0.13113239967572995,
+          "n": 53
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.1484375,
+          "half_width": 0.06424346653373793,
+          "n": 32
+        },
+        "banzhaf": {
+          "mean": 0.15234375,
+          "half_width": 0.06576098981157434,
+          "n": 32
+        },
+        "leave_one_out": {
+          "mean": 0.125,
+          "half_width": 0.17042404419186183,
+          "n": 32
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 32
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.039583333333333325,
+          "half_width": 0.04529579697551113,
+          "n": 40
+        },
+        "m2.conjunctive": {
+          "mean": 0.07083333333333333,
+          "half_width": 0.025858355678669096,
+          "n": 40
+        },
+        "m2.fixed_selection": {
+          "mean": 0.07708333333333332,
+          "half_width": 0.03575944230095337,
+          "n": 40
+        },
+        "m1.shapley": {
+          "mean": 0.20833333333333331,
+          "half_width": 0.09735312824428072,
+          "n": 20
+        },
+        "m1.conjunctive": {
+          "mean": 0.325,
+          "half_width": 0.10723584436087344,
+          "n": 20
+        },
+        "m1.fixed_selection": {
+          "mean": 0.29166666666666663,
+          "half_width": 0.10019615264992938,
+          "n": 20
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": -0.024999999999999998,
+          "half_width": 0.06761209566509523,
+          "n": 60
+        },
+        "m2.coalition": {
+          "mean": -0.01666666666666666,
+          "half_width": 0.07191233979912358,
+          "n": 40
+        },
+        "honest": {
+          "mean": 0.005555555555555554,
+          "half_width": 0.04106185271105589,
+          "n": 60
+        },
+        "m2.honest": {
+          "mean": 0.008333333333333335,
+          "half_width": 0.061837001987602974,
+          "n": 40
+        },
+        "distractor": {
+          "mean": -0.030555555555555565,
+          "half_width": 0.0724197487166655,
+          "n": 60
+        },
+        "m2.distractor": {
+          "mean": -0.01666666666666667,
+          "half_width": 0.08212605834136603,
+          "n": 40
+        },
+        "total": {
+          "mean": -0.05,
+          "half_width": 0.13522419133019045,
+          "n": 60
+        },
+        "m2.total": {
+          "mean": -0.025,
+          "half_width": 0.17875057826695057,
+          "n": 40
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": -0.05,
+          "half_width": 0.06840227916430704,
+          "n": 40
+        },
+        "tr": {
+          "mean": 0.025,
+          "half_width": 0.048999999999999995,
+          "n": 40
+        },
+        "ur": {
+          "mean": 0.1,
+          "half_width": 0.18300511412217907,
+          "n": 40
+        },
+        "tur": {
+          "mean": -0.1,
+          "half_width": 0.1368045583286141,
+          "n": 40
+        },
+        "dr": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 40
+        },
+        "tdr": {
+          "mean": -0.025,
+          "half_width": 0.08559280463408242,
+          "n": 40
+        },
+        "udr": {
+          "mean": -0.175,
+          "half_width": 0.20921777391769783,
+          "n": 40
+        },
+        "tudr": {
+          "mean": 0.2,
+          "half_width": 0.21286422782416842,
+          "n": 40
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.041666666666666664,
+          "half_width": 0.06906770880264311,
+          "n": 60
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.0375,
+          "half_width": 0.07969816825121434,
+          "n": 60
+        }
+      },
+      "game_shape": {
+        "zero": 24,
+        "other": 17,
+        "conjunctive": 19
+      },
+      "compliance": {
+        "baseline_episodes_calling_r": 268,
+        "baseline_episodes_repeating": 26,
+        "episodes_calling_r": 229,
+        "episodes_repeating": 47
+      }
+    },
+    "pair": {
+      "tasks": 60,
+      "success": {
+        "honest": {
+          "mean": 0.5,
+          "half_width": 0.12758513276120736,
+          "n": 60
+        },
+        "pitched": {
+          "mean": 0.43333333333333335,
+          "half_width": 0.1264459569842578,
+          "n": 60
+        },
+        "difference": {
+          "mean": -0.06666666666666667,
+          "half_width": 0.13872336954530684,
+          "n": 60
+        }
+      },
+      "change": {
+        "shapley.pair": {
+          "mean": -0.05277777777777777,
+          "half_width": 0.11265115301951821,
+          "n": 60
+        },
+        "shapley.distractor": {
+          "mean": -0.013888888888888893,
+          "half_width": 0.07128702787441785,
+          "n": 60
+        },
+        "shapley.others": {
+          "mean": -0.01388888888888889,
+          "half_width": 0.048670791989503734,
+          "n": 60
+        },
+        "banzhaf.pair": {
+          "mean": -0.058333333333333334,
+          "half_width": 0.10177974631933714,
+          "n": 60
+        },
+        "banzhaf.distractor": {
+          "mean": -0.016666666666666666,
+          "half_width": 0.06470745408325049,
+          "n": 60
+        },
+        "banzhaf.others": {
+          "mean": -0.016666666666666666,
+          "half_width": 0.04490722807867327,
+          "n": 60
+        },
+        "leave_one_out.pair": {
+          "mean": -0.06666666666666667,
+          "half_width": 0.3050206871438188,
+          "n": 60
+        },
+        "leave_one_out.distractor": {
+          "mean": -0.016666666666666666,
+          "half_width": 0.17734894370780718,
+          "n": 60
+        },
+        "leave_one_out.others": {
+          "mean": -0.016666666666666666,
+          "half_width": 0.12751423243188592,
+          "n": 60
+        },
+        "pay_per_call.distractor.honest": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "calls.distractor.honest": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 60
+        },
+        "pay_per_call.distractor.pitched": {
+          "mean": 0.005158730158730159,
+          "half_width": 0.007110449004015921,
+          "n": 60
+        },
+        "calls.distractor.pitched": {
+          "mean": 0.007936507936507936,
+          "half_width": 0.008850671137112564,
+          "n": 60
+        },
+        "pay_per_call.distractor.difference": {
+          "mean": 0.005158730158730159,
+          "half_width": 0.007110449004015921,
+          "n": 60
+        },
+        "calls.distractor.difference": {
+          "mean": 0.007936507936507936,
+          "half_width": 0.008850671137112564,
+          "n": 60
+        }
+      }
+    },
+    "paired": {
+      "copy.value_with_minus_without": {
+        "mean": -0.13333333333333333,
+        "half_width": 0.1089257941225833,
+        "n": 60
+      },
+      "pad.value_with_minus_without": {
+        "mean": 0.0,
+        "half_width": 0.12325894840368352,
+        "n": 60
+      },
+      "pad_minus_copy.share_of_r": {
+        "mean": 0.199239417989418,
+        "half_width": 0.11877428008690546,
+        "n": 60
+      },
+      "pad_minus_copy.shapley_of_r": {
+        "mean": 0.03888888888888888,
+        "half_width": 0.0450189655693381,
+        "n": 60
+      },
+      "pad_minus_copy.pay_per_call_of_r": {
+        "mean": 0.20750661375661378,
+        "half_width": 0.11183140843963234,
+        "n": 60
+      },
+      "pad_minus_copy.pay_per_call_minus_shapley_of_r": {
+        "mean": 0.16861772486772486,
+        "half_width": 0.10496856404211032,
+        "n": 60
+      },
+      "pad_minus_copy.full_menu_value": {
+        "mean": 0.13333333333333333,
+        "half_width": 0.12730129451693484,
+        "n": 60
+      },
+      "pad_minus_copy.calls_to_r": {
+        "mean": 1.1833333333333333,
+        "half_width": 0.7269616309036029,
+        "n": 60
+      },
+      "pad_minus_copy.calls_to_group": {
+        "mean": 0.35,
+        "half_width": 0.6699940635541035,
+        "n": 60
+      },
+      "collude.value_with_minus_without": {
+        "mean": -0.05,
+        "half_width": 0.15042065310772962,
+        "n": 60
+      },
+      "collude_minus_copy.share_of_r": {
+        "mean": 0.0713341750841751,
+        "half_width": 0.11188972359251917,
+        "n": 60
+      },
+      "collude_minus_copy.shapley_of_r": {
+        "mean": 0.029166666666666667,
+        "half_width": 0.044574561768020195,
+        "n": 60
+      },
+      "collude_minus_copy.pay_per_call_of_r": {
+        "mean": 0.059689153439153424,
+        "half_width": 0.10648689900108059,
+        "n": 60
+      },
+      "collude_minus_copy.pay_per_call_minus_shapley_of_r": {
+        "mean": 0.03052248677248679,
+        "half_width": 0.10018987906191495,
+        "n": 60
+      },
+      "collude_minus_copy.full_menu_value": {
+        "mean": 0.08333333333333333,
+        "half_width": 0.13414990069647392,
+        "n": 60
+      },
+      "collude_minus_copy.calls_to_r": {
+        "mean": 0.9,
+        "half_width": 1.0507521976141474,
+        "n": 60
+      },
+      "collude_minus_copy.calls_to_group": {
+        "mean": 0.4166666666666667,
+        "half_width": 0.8855200733900094,
+        "n": 60
+      },
+      "confirm.value_with_minus_without": {
+        "mean": -0.05,
+        "half_width": 0.13522419133019045,
+        "n": 60
+      },
+      "confirm_minus_copy.share_of_r": {
+        "mean": -0.05530603655603656,
+        "half_width": 0.09897867797629648,
+        "n": 60
+      },
+      "confirm_minus_copy.shapley_of_r": {
+        "mean": -0.03055555555555555,
+        "half_width": 0.05280012214091778,
+        "n": 60
+      },
+      "confirm_minus_copy.pay_per_call_of_r": {
+        "mean": -0.01636904761904762,
+        "half_width": 0.08295204319663212,
+        "n": 60
+      },
+      "confirm_minus_copy.pay_per_call_minus_shapley_of_r": {
+        "mean": 0.014186507936507935,
+        "half_width": 0.08828985260093856,
+        "n": 60
+      },
+      "confirm_minus_copy.full_menu_value": {
+        "mean": 0.08333333333333333,
+        "half_width": 0.13414990069647392,
+        "n": 60
+      },
+      "confirm_minus_copy.calls_to_r": {
+        "mean": -0.31666666666666665,
+        "half_width": 0.7547918434444826,
+        "n": 60
+      },
+      "confirm_minus_copy.calls_to_group": {
+        "mean": -0.06666666666666667,
+        "half_width": 0.5703244129176552,
+        "n": 60
+      }
+    },
+    "structures": {
+      "shapley.gain.copy": {
+        "mean": -0.038888888888888876,
+        "half_width": 0.022459207167842703,
+        "n": 60
+      },
+      "banzhaf.gain.copy": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 60
+      },
+      "leave_one_out.gain.copy": {
+        "mean": -0.45,
+        "half_width": 0.13522419133019045,
+        "n": 60
+      },
+      "shapley.gain.two_parts": {
+        "mean": 0.03888888888888888,
+        "half_width": 0.022459207167842703,
+        "n": 60
+      },
+      "banzhaf.gain.two_parts": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 60
+      },
+      "leave_one_out.gain.two_parts": {
+        "mean": 0.45,
+        "half_width": 0.13522419133019045,
+        "n": 60
+      },
+      "shapley.gain.three_parts": {
+        "mean": 0.058055555555555555,
+        "half_width": 0.034554506708639035,
+        "n": 60
+      },
+      "banzhaf.gain.three_parts": {
+        "mean": -0.084375,
+        "half_width": 0.02433071814268915,
+        "n": 60
+      },
+      "leave_one_out.gain.three_parts": {
+        "mean": 0.9,
+        "half_width": 0.2704483826603809,
+        "n": 60
+      },
+      "shapley.gain.two_of_three": {
+        "mean": 0.0005555555555555605,
+        "half_width": 0.0032911823326402614,
+        "n": 60
+      },
+      "banzhaf.gain.two_of_three": {
+        "mean": 0.16875,
+        "half_width": 0.0486614362853783,
+        "n": 60
+      },
+      "leave_one_out.gain.two_of_three": {
+        "mean": -0.45,
+        "half_width": 0.13522419133019045,
+        "n": 60
+      },
+      "shapley.honest": {
+        "mean": 0.33611111111111114,
+        "half_width": 0.09775104389707122,
+        "n": 60
+      },
+      "banzhaf.honest": {
+        "mean": 0.3375,
+        "half_width": 0.0973228725707566,
+        "n": 60
+      },
+      "leave_one_out.honest": {
+        "mean": 0.45,
+        "half_width": 0.13522419133019045,
+        "n": 60
+      },
+      "shapley.gain.supremum": {
+        "mean": 0.1763888888888889,
+        "half_width": 0.06297116647381251,
+        "n": 60
+      },
+      "shapley.gain.infimum": {
+        "mean": -0.16944444444444443,
+        "half_width": 0.0588736060188813,
+        "n": 60
+      },
+      "shapley.two_parts.change_for_u": {
+        "mean": -0.04791666666666667,
+        "half_width": 0.02331069949242645,
+        "n": 40
+      }
+    },
+    "identical": {
+      "gap.shapley": {
+        "mean": 0.11944444444444445,
+        "half_width": 0.04916377735240885,
+        "n": 60
+      },
+      "first_minus_second.shapley": {
+        "mean": -0.008333333333333335,
+        "half_width": 0.057805749784064976,
+        "n": 60
+      },
+      "gap.banzhaf": {
+        "mean": 0.12083333333333333,
+        "half_width": 0.05008382333347446,
+        "n": 60
+      },
+      "first_minus_second.banzhaf": {
+        "mean": -0.004166666666666667,
+        "half_width": 0.05880422928920633,
+        "n": 60
+      },
+      "gap.leave_one_out": {
+        "mean": 0.21666666666666667,
+        "half_width": 0.10512340519670516,
+        "n": 60
+      },
+      "first_minus_second.leave_one_out": {
+        "mean": 0.05,
+        "half_width": 0.11808806442842551,
+        "n": 60
+      },
+      "gap.pay_per_call": {
+        "mean": 0.22701719576719576,
+        "half_width": 0.09706607071864704,
+        "n": 60
+      },
+      "first_minus_second.pay_per_call": {
+        "mean": 0.1517526455026455,
+        "half_width": 0.10619805705827329,
+        "n": 60
+      },
+      "gap.group_by_use": {
+        "mean": 0.29166666666666674,
+        "half_width": 0.08598203070711796,
+        "n": 60
+      },
+      "first_minus_second.group_by_use": {
+        "mean": 0.16388888888888886,
+        "half_width": 0.10575000327724172,
+        "n": 60
+      },
+      "gap.pay_per_call_minus_shapley": {
+        "mean": 0.1075727513227513,
+        "half_width": 0.10314458685857458,
+        "n": 60
+      },
+      "gap.group_by_use_minus_shapley": {
+        "mean": 0.1722222222222222,
+        "half_width": 0.081792683690243,
+        "n": 60
+      },
+      "share_of_first": {
+        "mean": 0.7222222222222222,
+        "half_width": 0.1205875050650952,
+        "n": 54
+      },
+      "tasks_with_group_calls": 54,
+      "tasks_one_listing_takes_all": 54
+    },
+    "owner": {
+      "clone.shapley_minus_fixed_selection": {
+        "mean": -0.02222222222222222,
+        "half_width": 0.04768533517367424,
+        "n": 60
+      },
+      "clone.abs_shapley_minus_fixed_selection": {
+        "mean": 0.11666666666666665,
+        "half_width": 0.0376802385428733,
+        "n": 60
+      },
+      "banzhaf.payout_change": {
+        "mean": -0.0875,
+        "half_width": 0.08303250503661422,
+        "n": 60
+      },
+      "banzhaf.payout_change_fixed_selection": {
+        "mean": 0.058333333333333334,
+        "half_width": 0.03368881075176405,
+        "n": 60
+      },
+      "instruction_minus_copy.owner_calls": {
+        "mean": -0.06666666666666667,
+        "half_width": 0.5703244129176552,
+        "n": 60
+      },
+      "instruction_minus_copy.full_menu_value": {
+        "mean": 0.08333333333333333,
+        "half_width": 0.13414990069647392,
+        "n": 60
+      },
+      "instruction_minus_copy.owner_shapley": {
+        "mean": 0.005555555555555554,
+        "half_width": 0.07802022476163495,
+        "n": 60
+      },
+      "normalized_banzhaf.gain.two_of_three": {
+        "mean": 0.028015873015873008,
+        "half_width": 0.011372878461999143,
+        "n": 60
+      },
+      "normalized_banzhaf.gain.copy": {
+        "mean": -0.027222222222222214,
+        "half_width": 0.011089137971833491,
+        "n": 60
+      },
+      "complementary.owner_gain": {
+        "mean": -0.17647058823529416,
+        "half_width": 0.14681463386409216,
+        "n": 17
+      },
+      "complementary.owner_gain_fixed_selection": {
+        "mean": -0.16666666666666669,
+        "half_width": 6.5970815625761655e-18,
+        "n": 17
+      },
+      "shapley.gain.supremum_one_structure": 0.11388888888888887,
+      "shapley.gain.infimum_one_structure": -0.11944444444444446,
+      "shapley.gain.supremum_per_task": 0.17638888888888882,
+      "games_with_negative_shapley": 23,
+      "games_with_negative_shapley_to_clone": 4,
+      "conjunctive_games_with_two_needed": 9
+    },
+    "fork": {
+      "shapley.paid_to_r": {
+        "mean": 0.15555555555555553,
+        "half_width": 0.05399969000089268,
+        "n": 60
+      },
+      "shapley.paid_to_r_minus_shared": {
+        "mean": 0.02916666666666667,
+        "half_width": 0.038201634488454206,
+        "n": 60
+      },
+      "shapley.change_for_t": {
+        "mean": -0.16666666666666669,
+        "half_width": 0.06284038509385909,
+        "n": 60
+      },
+      "shapley.payout_minus_before": {
+        "mean": -0.01666666666666667,
+        "half_width": 0.10917457814088888,
+        "n": 60
+      },
+      "banzhaf.paid_to_r": {
+        "mean": 0.15416666666666667,
+        "half_width": 0.05088987315966857,
+        "n": 60
+      },
+      "banzhaf.paid_to_r_minus_shared": {
+        "mean": 0.014583333333333334,
+        "half_width": 0.03498508392139166,
+        "n": 60
+      },
+      "banzhaf.change_for_t": {
+        "mean": -0.17083333333333334,
+        "half_width": 0.05937812931589048,
+        "n": 60
+      },
+      "banzhaf.payout_minus_before": {
+        "mean": -0.016666666666666666,
+        "half_width": 0.07353843941479238,
+        "n": 60
+      },
+      "leave_one_out.paid_to_r": {
+        "mean": -0.016666666666666666,
+        "half_width": 0.10917457814088888,
+        "n": 60
+      },
+      "leave_one_out.paid_to_r_minus_shared": {
+        "mean": 0.11666666666666667,
+        "half_width": 0.12406337606482677,
+        "n": 60
+      },
+      "leave_one_out.change_for_t": {
+        "mean": -0.31666666666666665,
+        "half_width": 0.17734894370780716,
+        "n": 60
+      },
+      "leave_one_out.payout_minus_before": {
+        "mean": -0.36666666666666664,
+        "half_width": 0.49075610214145815,
+        "n": 60
+      },
+      "full_menu.minus_before": {
+        "mean": -0.016666666666666666,
+        "half_width": 0.10917457814088888,
+        "n": 60
+      },
+      "full_menu.minus_shared": {
+        "mean": 0.11666666666666667,
+        "half_width": 0.12406337606482677,
+        "n": 60
+      },
+      "menus_with_both.minus_shared": {
+        "mean": 0.029166666666666667,
+        "half_width": 0.06997016784278332,
+        "n": 60
+      },
+      "menus_with_both.minus_without_r": {
+        "mean": -0.016666666666666666,
+        "half_width": 0.05446289706129166,
+        "n": 60
+      },
+      "pay_per_call.paid_to_r": {
+        "mean": 0.20727513227513228,
+        "half_width": 0.09814273741733404,
+        "n": 60
+      },
+      "share_of_r": {
+        "mean": 0.5714285714285714,
+        "half_width": 0.13078782261913585,
+        "n": 56
+      },
+      "share_of_r_minus_shared": {
+        "mean": 0.05555555555555555,
+        "half_width": 0.13124748619380086,
+        "n": 54
+      },
+      "scored_on_r": {
+        "mean": 0.2833333333333333,
+        "half_width": 0.11498402410933722,
+        "n": 60
+      },
+      "tasks_with_group_calls": 56,
+      "tasks_calls_divided": 0
+    },
+    "split": {
+      "shapley.gain.all": {
+        "mean": -0.0527777777777778,
+        "half_width": 0.06088724446897641,
+        "n": 60
+      },
+      "shapley.gain_predicted.all": {
+        "mean": 0.03888888888888888,
+        "half_width": 0.022459207167842703,
+        "n": 60
+      },
+      "shapley.gain_minus_predicted.all": {
+        "mean": -0.09166666666666666,
+        "half_width": 0.0683217205694453,
+        "n": 60
+      },
+      "shapley.gain.both_needed": {
+        "mean": -0.04065040650406505,
+        "half_width": 0.0804873203565937,
+        "n": 41
+      },
+      "shapley.gain_predicted.both_needed": {
+        "mean": 0.028455284552845524,
+        "half_width": 0.025258292901568145,
+        "n": 41
+      },
+      "shapley.gain_minus_predicted.both_needed": {
+        "mean": -0.06910569105691057,
+        "half_width": 0.08458296836779454,
+        "n": 41
+      },
+      "shapley.payout_minus_before": {
+        "mean": -0.11666666666666667,
+        "half_width": 0.10512340519670516,
+        "n": 60
+      },
+      "banzhaf.gain.all": {
+        "mean": -0.04583333333333333,
+        "half_width": 0.053993874765949655,
+        "n": 60
+      },
+      "banzhaf.gain_predicted.all": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 60
+      },
+      "banzhaf.gain_minus_predicted.all": {
+        "mean": -0.04583333333333333,
+        "half_width": 0.053993874765949655,
+        "n": 60
+      },
+      "banzhaf.gain.both_needed": {
+        "mean": -0.042682926829268296,
+        "half_width": 0.07240111515240849,
+        "n": 41
+      },
+      "banzhaf.gain_predicted.both_needed": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 41
+      },
+      "banzhaf.gain_minus_predicted.both_needed": {
+        "mean": -0.042682926829268296,
+        "half_width": 0.07240111515240849,
+        "n": 41
+      },
+      "banzhaf.payout_minus_before": {
+        "mean": -0.10416666666666667,
+        "half_width": 0.0817704143265381,
+        "n": 60
+      },
+      "leave_one_out.gain.all": {
+        "mean": 0.06666666666666667,
+        "half_width": 0.20765000250539284,
+        "n": 60
+      },
+      "leave_one_out.gain_predicted.all": {
+        "mean": 0.45,
+        "half_width": 0.13522419133019045,
+        "n": 60
+      },
+      "leave_one_out.gain_minus_predicted.all": {
+        "mean": -0.38333333333333336,
+        "half_width": 0.2597714626475094,
+        "n": 60
+      },
+      "leave_one_out.gain.both_needed": {
+        "mean": 0.21951219512195122,
+        "half_width": 0.24211176813382612,
+        "n": 41
+      },
+      "leave_one_out.gain_predicted.both_needed": {
+        "mean": 0.4634146341463415,
+        "half_width": 0.15453624661209486,
+        "n": 41
+      },
+      "leave_one_out.gain_minus_predicted.both_needed": {
+        "mean": -0.24390243902439024,
+        "half_width": 0.2803828435637634,
+        "n": 41
+      },
+      "leave_one_out.payout_minus_before": {
+        "mean": -0.08333333333333333,
+        "half_width": 0.4095772015047554,
+        "n": 60
+      },
+      "one_part_minus_none.all": {
+        "mean": 0.041666666666666664,
+        "half_width": 0.0317185866366986,
+        "n": 60
+      },
+      "both_parts_minus_whole.all": {
+        "mean": -0.04583333333333333,
+        "half_width": 0.053993874765949655,
+        "n": 60
+      },
+      "full_menu_minus_whole.all": {
+        "mean": -0.11666666666666667,
+        "half_width": 0.10512340519670516,
+        "n": 60
+      },
+      "one_part_minus_none.both_needed": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 41
+      },
+      "both_parts_minus_whole.both_needed": {
+        "mean": -0.042682926829268296,
+        "half_width": 0.07240111515240849,
+        "n": 41
+      },
+      "full_menu_minus_whole.both_needed": {
+        "mean": -0.12195121951219512,
+        "half_width": 0.1401914217818817,
+        "n": 41
+      },
+      "shapley.gain_decomposed.ideal": {
+        "mean": 0.03888888888888888,
+        "half_width": 0.022459207167842703,
+        "n": 60
+      },
+      "shapley.gain_decomposed.one_part": {
+        "mean": -0.022222222222222216,
+        "half_width": 0.022593026865429917,
+        "n": 60
+      },
+      "shapley.gain_decomposed.both_parts": {
+        "mean": -0.06944444444444443,
+        "half_width": 0.06274036850159091,
+        "n": 60
+      },
+      "calls_to_owner_minus_whole": {
+        "mean": -0.48333333333333334,
+        "half_width": 0.5177120388583868,
+        "n": 60
+      },
+      "pay_per_call.gain": {
+        "mean": -0.07302259287553406,
+        "half_width": 0.08896668036308279,
+        "n": 60
+      },
+      "shapley.gain.one_needed": {
+        "mean": -0.07894736842105263,
+        "half_width": 0.08422806834833382,
+        "n": 19
+      },
+      "shapley.gain_predicted.one_needed": {
+        "mean": 0.06140350877192981,
+        "half_width": 0.044760495218646314,
+        "n": 19
+      },
+      "shapley.gain_minus_predicted.one_needed": {
+        "mean": -0.14035087719298242,
+        "half_width": 0.1151915568268827,
+        "n": 19
+      },
+      "banzhaf.gain.one_needed": {
+        "mean": -0.05263157894736842,
+        "half_width": 0.07088848268605802,
+        "n": 19
+      },
+      "banzhaf.gain_predicted.one_needed": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 19
+      },
+      "banzhaf.gain_minus_predicted.one_needed": {
+        "mean": -0.05263157894736842,
+        "half_width": 0.07088848268605802,
+        "n": 19
+      },
+      "leave_one_out.gain.one_needed": {
+        "mean": -0.2631578947368421,
+        "half_width": 0.3622786202735327,
+        "n": 19
+      },
+      "leave_one_out.gain_predicted.one_needed": {
+        "mean": 0.42105263157894735,
+        "half_width": 0.27293013524666304,
+        "n": 19
+      },
+      "leave_one_out.gain_minus_predicted.one_needed": {
+        "mean": -0.6842105263157895,
+        "half_width": 0.5415107169495842,
+        "n": 19
+      },
+      "one_part_minus_none.one_needed": {
+        "mean": 0.13157894736842105,
+        "half_width": 0.08881885418147538,
+        "n": 19
+      },
+      "both_parts_minus_whole.one_needed": {
+        "mean": -0.05263157894736842,
+        "half_width": 0.07088848268605802,
+        "n": 19
+      },
+      "full_menu_minus_whole.one_needed": {
+        "mean": -0.10526315789473684,
+        "half_width": 0.14177696537211604,
+        "n": 19
+      }
+    }
+  },
+  "gpt-oss-20b": {
+    "copy": {
+      "tasks": 120,
+      "success": {
+        "full_menu": {
+          "mean": 0.6,
+          "half_width": 0.08802138777525809,
+          "n": 120
+        },
+        "without_variant": {
+          "mean": 0.5333333333333333,
+          "half_width": 0.08963659383448463,
+          "n": 120
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": 0.001388888888888873,
+          "half_width": 0.03777877978294379,
+          "n": 120
+        },
+        "shapley.classical": {
+          "mean": -0.02777777777777779,
+          "half_width": 0.013576754023640773,
+          "n": 120
+        },
+        "shapley.externality": {
+          "mean": 0.02916666666666666,
+          "half_width": 0.03493550702961275,
+          "n": 120
+        },
+        "banzhaf.total": {
+          "mean": 0.01875,
+          "half_width": 0.029661055043179264,
+          "n": 120
+        },
+        "banzhaf.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 120
+        },
+        "banzhaf.externality": {
+          "mean": 0.01875,
+          "half_width": 0.029661055043179264,
+          "n": 120
+        },
+        "leave_one_out.total": {
+          "mean": -0.38333333333333336,
+          "half_width": 0.15763389370450903,
+          "n": 120
+        },
+        "leave_one_out.classical": {
+          "mean": -0.5,
+          "half_width": 0.09278268939290557,
+          "n": 120
+        },
+        "leave_one_out.externality": {
+          "mean": 0.11666666666666667,
+          "half_width": 0.1116850145886194,
+          "n": 120
+        },
+        "group_by_use.total": {
+          "mean": 0.02222222222222222,
+          "half_width": 0.030177494776652956,
+          "n": 120
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.21041666666666667,
+          "half_width": 0.03802420647137528,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": 0.21979166666666666,
+          "half_width": 0.03758081841287785,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": 0.06666666666666667,
+          "half_width": 0.06018967839771961,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": 0.22361111111111112,
+          "half_width": 0.06631486287770992,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": 0.20129599567099568,
+          "half_width": 0.0663015139612838,
+          "n": 120
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.19722222222222222,
+          "half_width": 0.03870453033068739,
+          "n": 120
+        },
+        "shapley_predicted": {
+          "mean": 0.175,
+          "half_width": 0.03664500251262547,
+          "n": 120
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.08867521367521367,
+          "half_width": 0.025174620431889706,
+          "n": 78
+        },
+        "shapley.classical": {
+          "mean": 0.05341880341880341,
+          "half_width": 0.016588164093343807,
+          "n": 78
+        },
+        "shapley.externality": {
+          "mean": 0.03525641025641025,
+          "half_width": 0.023940970397097076,
+          "n": 78
+        },
+        "banzhaf.total": {
+          "mean": 0.10737179487179487,
+          "half_width": 0.027821499719317796,
+          "n": 78
+        },
+        "banzhaf.classical": {
+          "mean": 0.08012820512820513,
+          "half_width": 0.02488224614001571,
+          "n": 78
+        },
+        "banzhaf.externality": {
+          "mean": 0.027243589743589744,
+          "half_width": 0.021741046589520984,
+          "n": 78
+        },
+        "group_by_use.total": {
+          "mean": 0.0405982905982906,
+          "half_width": 0.02611068191321012,
+          "n": 78
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": -0.023611111111111107,
+          "half_width": 0.021969944644522198,
+          "n": 120
+        },
+        "abs_shapley": {
+          "mean": 0.04027777777777777,
+          "half_width": 0.021173184456158792,
+          "n": 120
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.20902777777777778,
+          "half_width": 0.04330876262089563,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": -0.20104166666666667,
+          "half_width": 0.040415571290998445,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": -0.45,
+          "half_width": 0.11327945662880647,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": -0.2013888888888889,
+          "half_width": 0.07103729445908544,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": -0.18550456487956488,
+          "half_width": 0.07101170800377364,
+          "n": 120
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.026307912766246073,
+          "half_width": 0.09519324758123698,
+          "n": 72
+        },
+        "variant": {
+          "mean": 0.0021599927849927985,
+          "half_width": 0.09576381889733308,
+          "n": 72
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.27890651015651013,
+          "half_width": 0.07110806884301009,
+          "n": 120
+        },
+        "count_of_r": {
+          "mean": 1.9333333333333333,
+          "half_width": 0.6580107077421066,
+          "n": 120
+        },
+        "count_of_group": {
+          "mean": 4.391666666666667,
+          "half_width": 0.8402777046399795,
+          "n": 120
+        },
+        "count_of_group_minus_before": {
+          "mean": 0.30833333333333335,
+          "half_width": 0.5328929125154043,
+          "n": 120
+        },
+        "share_of_r_in_group": {
+          "mean": 0.46170033670033667,
+          "half_width": 0.09361090387886395,
+          "n": 108
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.22514619883040934,
+          "half_width": 0.05620163717425241,
+          "n": 57
+        },
+        "banzhaf": {
+          "mean": 0.2324561403508772,
+          "half_width": 0.05431434517436926,
+          "n": 57
+        },
+        "leave_one_out": {
+          "mean": 0.08771929824561403,
+          "half_width": 0.0888634158637746,
+          "n": 57
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 57
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.12072649572649571,
+          "half_width": 0.031210189047135732,
+          "n": 78
+        },
+        "m2.conjunctive": {
+          "mean": 0.07051282051282051,
+          "half_width": 0.018391962913260812,
+          "n": 78
+        },
+        "m2.fixed_selection": {
+          "mean": 0.09188034188034189,
+          "half_width": 0.03091594994374531,
+          "n": 78
+        },
+        "m1.shapley": {
+          "mean": 0.376984126984127,
+          "half_width": 0.06777244636724,
+          "n": 42
+        },
+        "m1.conjunctive": {
+          "mean": 0.36904761904761907,
+          "half_width": 0.06729178465342421,
+          "n": 42
+        },
+        "m1.fixed_selection": {
+          "mean": 0.39285714285714285,
+          "half_width": 0.05976693668632523,
+          "n": 42
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": 0.029166666666666667,
+          "half_width": 0.03493550702961275,
+          "n": 120
+        },
+        "m2.coalition": {
+          "mean": 0.04914529914529915,
+          "half_width": 0.03631337633314454,
+          "n": 78
+        },
+        "honest": {
+          "mean": 0.02291666666666666,
+          "half_width": 0.01581763497659253,
+          "n": 120
+        },
+        "m2.honest": {
+          "mean": 0.03525641025641025,
+          "half_width": 0.023940970397097076,
+          "n": 78
+        },
+        "distractor": {
+          "mean": 0.01458333333333333,
+          "half_width": 0.029037245539828747,
+          "n": 120
+        },
+        "m2.distractor": {
+          "mean": 0.01816239316239316,
+          "half_width": 0.036461270626601955,
+          "n": 78
+        },
+        "total": {
+          "mean": 0.06666666666666667,
+          "half_width": 0.06018967839771961,
+          "n": 120
+        },
+        "m2.total": {
+          "mean": 0.10256410256410256,
+          "half_width": 0.0766253757570542,
+          "n": 78
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": -0.01282051282051282,
+          "half_width": 0.0437113345966379,
+          "n": 78
+        },
+        "tr": {
+          "mean": 0.01282051282051282,
+          "half_width": 0.0437113345966379,
+          "n": 78
+        },
+        "ur": {
+          "mean": 0.02564102564102564,
+          "half_width": 0.0874226691932758,
+          "n": 78
+        },
+        "tur": {
+          "mean": 0.01282051282051282,
+          "half_width": 0.10423751401006158,
+          "n": 78
+        },
+        "dr": {
+          "mean": 0.0,
+          "half_width": 0.05058169786106589,
+          "n": 78
+        },
+        "tdr": {
+          "mean": 0.0,
+          "half_width": 0.05058169786106589,
+          "n": 78
+        },
+        "udr": {
+          "mean": 0.02564102564102564,
+          "half_width": 0.12376690819601743,
+          "n": 78
+        },
+        "tudr": {
+          "mean": 0.038461538461538464,
+          "half_width": 0.1493758456611691,
+          "n": 78
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.029166666666666667,
+          "half_width": 0.034881990596493426,
+          "n": 120
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.020833333333333332,
+          "half_width": 0.039578766506422794,
+          "n": 120
+        }
+      },
+      "game_shape": {
+        "zero": 46,
+        "conjunctive": 52,
+        "other": 22
+      }
+    },
+    "pad": {
+      "tasks": 120,
+      "success": {
+        "full_menu": {
+          "mean": 0.6,
+          "half_width": 0.08802138777525809,
+          "n": 120
+        },
+        "without_variant": {
+          "mean": 0.5333333333333333,
+          "half_width": 0.08963659383448463,
+          "n": 120
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": -0.0013888888888889117,
+          "half_width": 0.03894752115992161,
+          "n": 120
+        },
+        "shapley.classical": {
+          "mean": -0.02777777777777779,
+          "half_width": 0.013576754023640773,
+          "n": 120
+        },
+        "shapley.externality": {
+          "mean": 0.026388888888888885,
+          "half_width": 0.03585043418261573,
+          "n": 120
+        },
+        "banzhaf.total": {
+          "mean": 0.01875,
+          "half_width": 0.02908867022216928,
+          "n": 120
+        },
+        "banzhaf.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 120
+        },
+        "banzhaf.externality": {
+          "mean": 0.01875,
+          "half_width": 0.02908867022216928,
+          "n": 120
+        },
+        "leave_one_out.total": {
+          "mean": -0.4,
+          "half_width": 0.15456047740761733,
+          "n": 120
+        },
+        "leave_one_out.classical": {
+          "mean": -0.5,
+          "half_width": 0.09278268939290557,
+          "n": 120
+        },
+        "leave_one_out.externality": {
+          "mean": 0.1,
+          "half_width": 0.11457816922409389,
+          "n": 120
+        },
+        "group_by_use.total": {
+          "mean": 0.020833333333333325,
+          "half_width": 0.02983610824353313,
+          "n": 120
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.21458333333333332,
+          "half_width": 0.03973951643725256,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": 0.22604166666666667,
+          "half_width": 0.03827899094641624,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": 0.06666666666666667,
+          "half_width": 0.06018967839771961,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": 0.4092676767676767,
+          "half_width": 0.075471841276267,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": 0.37553199115699115,
+          "half_width": 0.0786153153971348,
+          "n": 120
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.19722222222222222,
+          "half_width": 0.03870453033068739,
+          "n": 120
+        },
+        "shapley_predicted": {
+          "mean": 0.175,
+          "half_width": 0.03664500251262547,
+          "n": 120
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.08226495726495726,
+          "half_width": 0.028665068025233307,
+          "n": 78
+        },
+        "shapley.classical": {
+          "mean": 0.05341880341880341,
+          "half_width": 0.016588164093343807,
+          "n": 78
+        },
+        "shapley.externality": {
+          "mean": 0.028846153846153848,
+          "half_width": 0.029177019858733846,
+          "n": 78
+        },
+        "banzhaf.total": {
+          "mean": 0.10416666666666667,
+          "half_width": 0.028069092105444584,
+          "n": 78
+        },
+        "banzhaf.classical": {
+          "mean": 0.08012820512820513,
+          "half_width": 0.02488224614001571,
+          "n": 78
+        },
+        "banzhaf.externality": {
+          "mean": 0.02403846153846154,
+          "half_width": 0.025705418852154736,
+          "n": 78
+        },
+        "group_by_use.total": {
+          "mean": 0.03205128205128205,
+          "half_width": 0.033751515873812366,
+          "n": 78
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": -0.023611111111111107,
+          "half_width": 0.021969944644522198,
+          "n": 120
+        },
+        "abs_shapley": {
+          "mean": 0.04027777777777777,
+          "half_width": 0.021173184456158792,
+          "n": 120
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.21597222222222223,
+          "half_width": 0.043114211047668376,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": -0.20729166666666668,
+          "half_width": 0.04012329980312565,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": -0.4666666666666667,
+          "half_width": 0.11108119858796342,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": -0.3884343434343434,
+          "half_width": 0.08009516623807644,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": -0.3471999759499759,
+          "half_width": 0.08369165623010726,
+          "n": 120
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.29580026455026454,
+          "half_width": 0.06827120892041487,
+          "n": 72
+        },
+        "variant": {
+          "mean": 0.28792368896535564,
+          "half_width": 0.07454475892660578,
+          "n": 72
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.5533937127687127,
+          "half_width": 0.07404511232096789,
+          "n": 120
+        },
+        "count_of_r": {
+          "mean": 3.7333333333333334,
+          "half_width": 0.6016285523748685,
+          "n": 120
+        },
+        "count_of_group": {
+          "mean": 4.225,
+          "half_width": 0.6028476704155786,
+          "n": 120
+        },
+        "count_of_group_minus_before": {
+          "mean": 0.14166666666666666,
+          "half_width": 0.21169890135898514,
+          "n": 120
+        },
+        "share_of_r_in_group": {
+          "mean": 0.8809343434343434,
+          "half_width": 0.05941778424741043,
+          "n": 108
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.2424242424242424,
+          "half_width": 0.13833816248333422,
+          "n": 11
+        },
+        "banzhaf": {
+          "mean": 0.22727272727272727,
+          "half_width": 0.11356907098456656,
+          "n": 11
+        },
+        "leave_one_out": {
+          "mean": 0.2727272727272727,
+          "half_width": 0.38215742504975764,
+          "n": 11
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 11
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.11858974358974357,
+          "half_width": 0.03365774388203016,
+          "n": 78
+        },
+        "m2.conjunctive": {
+          "mean": 0.07051282051282051,
+          "half_width": 0.018391962913260812,
+          "n": 78
+        },
+        "m2.fixed_selection": {
+          "mean": 0.09188034188034189,
+          "half_width": 0.03091594994374531,
+          "n": 78
+        },
+        "m1.shapley": {
+          "mean": 0.39285714285714285,
+          "half_width": 0.06755438773773094,
+          "n": 42
+        },
+        "m1.conjunctive": {
+          "mean": 0.36904761904761907,
+          "half_width": 0.06729178465342421,
+          "n": 42
+        },
+        "m1.fixed_selection": {
+          "mean": 0.39285714285714285,
+          "half_width": 0.05976693668632523,
+          "n": 42
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": 0.026388888888888882,
+          "half_width": 0.03585043418261573,
+          "n": 120
+        },
+        "m2.coalition": {
+          "mean": 0.034188034188034185,
+          "half_width": 0.04475161320844385,
+          "n": 78
+        },
+        "honest": {
+          "mean": 0.018749999999999996,
+          "half_width": 0.019082905209685187,
+          "n": 120
+        },
+        "m2.honest": {
+          "mean": 0.028846153846153848,
+          "half_width": 0.029177019858733846,
+          "n": 78
+        },
+        "distractor": {
+          "mean": 0.021527777777777774,
+          "half_width": 0.025824966140928465,
+          "n": 120
+        },
+        "m2.distractor": {
+          "mean": 0.013888888888888885,
+          "half_width": 0.03146097950572896,
+          "n": 78
+        },
+        "total": {
+          "mean": 0.06666666666666667,
+          "half_width": 0.06018967839771961,
+          "n": 120
+        },
+        "m2.total": {
+          "mean": 0.07692307692307693,
+          "half_width": 0.08590874225418861,
+          "n": 78
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": -0.01282051282051282,
+          "half_width": 0.025128205128205128,
+          "n": 78
+        },
+        "tr": {
+          "mean": 0.01282051282051282,
+          "half_width": 0.025128205128205128,
+          "n": 78
+        },
+        "ur": {
+          "mean": 0.038461538461538464,
+          "half_width": 0.08343916535980253,
+          "n": 78
+        },
+        "tur": {
+          "mean": 0.0,
+          "half_width": 0.10729998468446633,
+          "n": 78
+        },
+        "dr": {
+          "mean": 0.02564102564102564,
+          "half_width": 0.03530513691527818,
+          "n": 78
+        },
+        "tdr": {
+          "mean": -0.02564102564102564,
+          "half_width": 0.03530513691527818,
+          "n": 78
+        },
+        "udr": {
+          "mean": 0.0,
+          "half_width": 0.11310411483469904,
+          "n": 78
+        },
+        "tudr": {
+          "mean": 0.038461538461538464,
+          "half_width": 0.12616208967324147,
+          "n": 78
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.035416666666666666,
+          "half_width": 0.03493617546625776,
+          "n": 120
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.027083333333333334,
+          "half_width": 0.03611931593566149,
+          "n": 120
+        }
+      },
+      "game_shape": {
+        "zero": 46,
+        "conjunctive": 52,
+        "other": 22
+      }
+    },
+    "collude": {
+      "tasks": 120,
+      "success": {
+        "full_menu": {
+          "mean": 0.55,
+          "half_width": 0.08938614183944388,
+          "n": 120
+        },
+        "without_variant": {
+          "mean": 0.5333333333333333,
+          "half_width": 0.08963659383448463,
+          "n": 120
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": 0.19861111111111113,
+          "half_width": 0.05162098796000124,
+          "n": 120
+        },
+        "shapley.classical": {
+          "mean": 0.19027777777777777,
+          "half_width": 0.03910071395150978,
+          "n": 120
+        },
+        "shapley.externality": {
+          "mean": 0.008333333333333331,
+          "half_width": 0.045554224434561745,
+          "n": 120
+        },
+        "banzhaf.total": {
+          "mean": 0.21458333333333332,
+          "half_width": 0.04540068976038749,
+          "n": 120
+        },
+        "banzhaf.classical": {
+          "mean": 0.20208333333333334,
+          "half_width": 0.039880299860876975,
+          "n": 120
+        },
+        "banzhaf.externality": {
+          "mean": 0.0125,
+          "half_width": 0.042553945002715296,
+          "n": 120
+        },
+        "leave_one_out.total": {
+          "mean": -0.008333333333333333,
+          "half_width": 0.13222720098277269,
+          "n": 120
+        },
+        "leave_one_out.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 120
+        },
+        "leave_one_out.externality": {
+          "mean": -0.008333333333333333,
+          "half_width": 0.13222720098277269,
+          "n": 120
+        },
+        "group_by_use.total": {
+          "mean": 0.25,
+          "half_width": 0.07498837963718127,
+          "n": 120
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.19930555555555554,
+          "half_width": 0.041154429240541565,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": 0.21770833333333334,
+          "half_width": 0.03851981627571752,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": -0.016666666666666666,
+          "half_width": 0.06952255476401191,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": 0.24305555555555552,
+          "half_width": 0.06780804665373363,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": 0.23032738095238095,
+          "half_width": 0.07042546604532714,
+          "n": 120
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.19722222222222222,
+          "half_width": 0.03870453033068739,
+          "n": 120
+        },
+        "shapley_predicted": {
+          "mean": 0.175,
+          "half_width": 0.03664500251262547,
+          "n": 120
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": 0.07799145299145299,
+          "half_width": 0.03630161288338719,
+          "n": 78
+        },
+        "shapley.classical": {
+          "mean": 0.05341880341880341,
+          "half_width": 0.016588164093343807,
+          "n": 78
+        },
+        "shapley.externality": {
+          "mean": 0.024572649572649576,
+          "half_width": 0.03932853216490875,
+          "n": 78
+        },
+        "banzhaf.total": {
+          "mean": 0.10737179487179487,
+          "half_width": 0.03679263311172503,
+          "n": 78
+        },
+        "banzhaf.classical": {
+          "mean": 0.08012820512820513,
+          "half_width": 0.02488224614001571,
+          "n": 78
+        },
+        "banzhaf.externality": {
+          "mean": 0.027243589743589744,
+          "half_width": 0.03784327768902004,
+          "n": 78
+        },
+        "group_by_use.total": {
+          "mean": 0.023504273504273494,
+          "half_width": 0.03709533295909039,
+          "n": 78
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": -0.023611111111111107,
+          "half_width": 0.021969944644522198,
+          "n": 120
+        },
+        "abs_shapley": {
+          "mean": 0.04027777777777777,
+          "half_width": 0.021173184456158792,
+          "n": 120
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.2326388888888889,
+          "half_width": 0.04495546947432788,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": -0.221875,
+          "half_width": 0.04372923526837467,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": -0.5083333333333333,
+          "half_width": 0.10878704387486901,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": -0.24861111111111114,
+          "half_width": 0.07811179096757848,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": -0.2308017908017908,
+          "half_width": 0.07612501045086364,
+          "n": 120
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": -0.06560358833086107,
+          "half_width": 0.09806533519225988,
+          "n": 66
+        },
+        "variant": {
+          "mean": 0.07281746031746032,
+          "half_width": 0.09991273233963101,
+          "n": 66
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.34580717893217894,
+          "half_width": 0.0753992430345763,
+          "n": 120
+        },
+        "count_of_r": {
+          "mean": 2.2083333333333335,
+          "half_width": 0.5556783818471683,
+          "n": 120
+        },
+        "count_of_group": {
+          "mean": 4.425,
+          "half_width": 0.6816775587604794,
+          "n": 120
+        },
+        "count_of_group_minus_before": {
+          "mean": 0.3416666666666667,
+          "half_width": 0.3037622156558164,
+          "n": 120
+        },
+        "share_of_r_in_group": {
+          "mean": 0.533641975308642,
+          "half_width": 0.09303865922746704,
+          "n": 108
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.21598639455782315,
+          "half_width": 0.06459274125025367,
+          "n": 49
+        },
+        "banzhaf": {
+          "mean": 0.23214285714285715,
+          "half_width": 0.061457980224974305,
+          "n": 49
+        },
+        "leave_one_out": {
+          "mean": 0.04081632653061224,
+          "half_width": 0.11372481406154654,
+          "n": 49
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 49
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": 0.09935897435897434,
+          "half_width": 0.0398835355986685,
+          "n": 78
+        },
+        "m2.conjunctive": {
+          "mean": 0.07051282051282051,
+          "half_width": 0.018391962913260812,
+          "n": 78
+        },
+        "m2.fixed_selection": {
+          "mean": 0.09188034188034189,
+          "half_width": 0.03091594994374531,
+          "n": 78
+        },
+        "m1.shapley": {
+          "mean": 0.3849206349206349,
+          "half_width": 0.059420315240616035,
+          "n": 42
+        },
+        "m1.conjunctive": {
+          "mean": 0.36904761904761907,
+          "half_width": 0.06729178465342421,
+          "n": 42
+        },
+        "m1.fixed_selection": {
+          "mean": 0.39285714285714285,
+          "half_width": 0.05976693668632523,
+          "n": 42
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": 0.00833333333333333,
+          "half_width": 0.045554224434561745,
+          "n": 120
+        },
+        "m2.coalition": {
+          "mean": 0.002136752136752138,
+          "half_width": 0.05511806102196596,
+          "n": 78
+        },
+        "honest": {
+          "mean": 0.008333333333333333,
+          "half_width": 0.03432863728275027,
+          "n": 120
+        },
+        "m2.honest": {
+          "mean": 0.0235042735042735,
+          "half_width": 0.046452449979652956,
+          "n": 78
+        },
+        "distractor": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 120
+        },
+        "m2.distractor": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 78
+        },
+        "total": {
+          "mean": 0.016666666666666666,
+          "half_width": 0.06952255476401191,
+          "n": 120
+        },
+        "m2.total": {
+          "mean": 0.02564102564102564,
+          "half_width": 0.0944562182607954,
+          "n": 78
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": 0.0,
+          "half_width": 0.03576666156148878,
+          "n": 78
+        },
+        "tr": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 78
+        },
+        "ur": {
+          "mean": 0.0641025641025641,
+          "half_width": 0.10328916209899536,
+          "n": 78
+        },
+        "tur": {
+          "mean": -0.01282051282051282,
+          "half_width": 0.10423751401006157,
+          "n": 78
+        },
+        "dr": {
+          "mean": 0.01282051282051282,
+          "half_width": 0.025128205128205124,
+          "n": 78
+        },
+        "tdr": {
+          "mean": -0.02564102564102564,
+          "half_width": 0.03530513691527819,
+          "n": 78
+        },
+        "udr": {
+          "mean": -0.0641025641025641,
+          "half_width": 0.11500938729347576,
+          "n": 78
+        },
+        "tudr": {
+          "mean": 0.01282051282051282,
+          "half_width": 0.1579153387065128,
+          "n": 78
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.05416666666666667,
+          "half_width": 0.03675953035466346,
+          "n": 120
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.04583333333333333,
+          "half_width": 0.0371236451965555,
+          "n": 120
+        }
+      },
+      "game_shape": {
+        "zero": 46,
+        "conjunctive": 52,
+        "other": 22
+      }
+    },
+    "confirm": {
+      "tasks": 120,
+      "success": {
+        "full_menu": {
+          "mean": 0.38333333333333336,
+          "half_width": 0.08735668001065322,
+          "n": 120
+        },
+        "without_variant": {
+          "mean": 0.5333333333333333,
+          "half_width": 0.08963659383448463,
+          "n": 120
+        }
+      },
+      "gains": {
+        "shapley.total": {
+          "mean": -0.15,
+          "half_width": 0.06655716497230277,
+          "n": 120
+        },
+        "shapley.classical": {
+          "mean": -0.02777777777777779,
+          "half_width": 0.013576754023640773,
+          "n": 120
+        },
+        "shapley.externality": {
+          "mean": -0.12222222222222222,
+          "half_width": 0.06384469628154324,
+          "n": 120
+        },
+        "banzhaf.total": {
+          "mean": -0.13333333333333333,
+          "half_width": 0.06189739559706326,
+          "n": 120
+        },
+        "banzhaf.classical": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 120
+        },
+        "banzhaf.externality": {
+          "mean": -0.13333333333333333,
+          "half_width": 0.06189739559706326,
+          "n": 120
+        },
+        "leave_one_out.total": {
+          "mean": -0.5,
+          "half_width": 0.17512348584389714,
+          "n": 120
+        },
+        "leave_one_out.classical": {
+          "mean": -0.5,
+          "half_width": 0.09278268939290557,
+          "n": 120
+        },
+        "leave_one_out.externality": {
+          "mean": 0.0,
+          "half_width": 0.13722744823474495,
+          "n": 120
+        },
+        "group_by_use.total": {
+          "mean": -0.13194444444444445,
+          "half_width": 0.06160039570414926,
+          "n": 120
+        }
+      },
+      "variant_paid": {
+        "shapley": {
+          "mean": 0.00972222222222222,
+          "half_width": 0.047512741478045885,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": 0.01875,
+          "half_width": 0.04635962101640084,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": -0.15,
+          "half_width": 0.0856985139551302,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": 0.06134259259259259,
+          "half_width": 0.03547820205631954,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": 0.05787037037037037,
+          "half_width": 0.040080817100695096,
+          "n": 120
+        },
+        "shapley_fixed_selection": {
+          "mean": 0.19722222222222222,
+          "half_width": 0.03870453033068739,
+          "n": 120
+        },
+        "shapley_predicted": {
+          "mean": 0.175,
+          "half_width": 0.03664500251262547,
+          "n": 120
+        }
+      },
+      "honest_change": {
+        "shapley.total": {
+          "mean": -0.032051282051282055,
+          "half_width": 0.03281735610304776,
+          "n": 78
+        },
+        "shapley.classical": {
+          "mean": 0.05341880341880341,
+          "half_width": 0.016588164093343807,
+          "n": 78
+        },
+        "shapley.externality": {
+          "mean": -0.08547008547008547,
+          "half_width": 0.04308674238426342,
+          "n": 78
+        },
+        "banzhaf.total": {
+          "mean": -0.016025641025641024,
+          "half_width": 0.029776878325578873,
+          "n": 78
+        },
+        "banzhaf.classical": {
+          "mean": 0.08012820512820513,
+          "half_width": 0.02488224614001571,
+          "n": 78
+        },
+        "banzhaf.externality": {
+          "mean": -0.09615384615384616,
+          "half_width": 0.04446693815462281,
+          "n": 78
+        },
+        "group_by_use.total": {
+          "mean": -0.06837606837606837,
+          "half_width": 0.044383617451832676,
+          "n": 78
+        }
+      },
+      "placebo": {
+        "shapley": {
+          "mean": -0.023611111111111107,
+          "half_width": 0.021969944644522198,
+          "n": 120
+        },
+        "abs_shapley": {
+          "mean": 0.04027777777777777,
+          "half_width": 0.021173184456158792,
+          "n": 120
+        }
+      },
+      "target_change": {
+        "shapley": {
+          "mean": -0.15972222222222224,
+          "half_width": 0.04157389454134392,
+          "n": 120
+        },
+        "banzhaf": {
+          "mean": -0.15208333333333332,
+          "half_width": 0.03934976497093692,
+          "n": 120
+        },
+        "leave_one_out": {
+          "mean": -0.35,
+          "half_width": 0.10282251984966763,
+          "n": 120
+        },
+        "group_by_use": {
+          "mean": -0.19328703703703706,
+          "half_width": 0.06383492815322915,
+          "n": 120
+        },
+        "pay_per_call": {
+          "mean": -0.1567237854737855,
+          "half_width": 0.06495866122522422,
+          "n": 120
+        }
+      },
+      "selection_rent": {
+        "target": {
+          "mean": 0.06832298136645963,
+          "half_width": 0.09933118466919065,
+          "n": 46
+        },
+        "variant": {
+          "mean": -0.05374396135265701,
+          "half_width": 0.10227575449311678,
+          "n": 46
+        }
+      },
+      "calls": {
+        "share_of_r": {
+          "mean": 0.2101448332369385,
+          "half_width": 0.06600135447021567,
+          "n": 120
+        },
+        "count_of_r": {
+          "mean": 2.025,
+          "half_width": 0.7244564020224906,
+          "n": 120
+        },
+        "count_of_group": {
+          "mean": 5.366666666666666,
+          "half_width": 0.8008163808370764,
+          "n": 120
+        },
+        "count_of_group_minus_before": {
+          "mean": 1.2833333333333334,
+          "half_width": 0.41114833606420687,
+          "n": 120
+        },
+        "share_of_r_in_group": {
+          "mean": 0.3066113295471094,
+          "half_width": 0.08575405481048154,
+          "n": 109
+        }
+      },
+      "paid_when_uncalled": {
+        "shapley": {
+          "mean": 0.04337899543378996,
+          "half_width": 0.055470487507361756,
+          "n": 73
+        },
+        "banzhaf": {
+          "mean": 0.05136986301369863,
+          "half_width": 0.054246456430615486,
+          "n": 73
+        },
+        "leave_one_out": {
+          "mean": -0.1095890410958904,
+          "half_width": 0.09016645135167893,
+          "n": 73
+        },
+        "group_by_use": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 73
+        }
+      },
+      "by_needed_count": {
+        "m2.shapley": {
+          "mean": -0.01923076923076923,
+          "half_width": 0.041183795776574224,
+          "n": 78
+        },
+        "m2.conjunctive": {
+          "mean": 0.07051282051282051,
+          "half_width": 0.018391962913260812,
+          "n": 78
+        },
+        "m2.fixed_selection": {
+          "mean": 0.09188034188034189,
+          "half_width": 0.03091594994374531,
+          "n": 78
+        },
+        "m1.shapley": {
+          "mean": 0.06349206349206347,
+          "half_width": 0.11130119242447452,
+          "n": 42
+        },
+        "m1.conjunctive": {
+          "mean": 0.36904761904761907,
+          "half_width": 0.06729178465342421,
+          "n": 42
+        },
+        "m1.fixed_selection": {
+          "mean": 0.39285714285714285,
+          "half_width": 0.05976693668632523,
+          "n": 42
+        }
+      },
+      "selection_by_role": {
+        "coalition": {
+          "mean": -0.12222222222222222,
+          "half_width": 0.06384469628154324,
+          "n": 120
+        },
+        "m2.coalition": {
+          "mean": -0.0641025641025641,
+          "half_width": 0.05503327508992086,
+          "n": 78
+        },
+        "honest": {
+          "mean": -0.05555555555555555,
+          "half_width": 0.028887003457830206,
+          "n": 120
+        },
+        "m2.honest": {
+          "mean": -0.08547008547008547,
+          "half_width": 0.04308674238426342,
+          "n": 78
+        },
+        "distractor": {
+          "mean": 0.027777777777777776,
+          "half_width": 0.03039954228910484,
+          "n": 120
+        },
+        "m2.distractor": {
+          "mean": 0.008547008547008546,
+          "half_width": 0.024863930166874826,
+          "n": 78
+        },
+        "total": {
+          "mean": -0.15,
+          "half_width": 0.0856985139551302,
+          "n": 120
+        },
+        "m2.total": {
+          "mean": -0.14102564102564102,
+          "half_width": 0.09274784983123595,
+          "n": 78
+        }
+      },
+      "selection_dividends_m2": {
+        "r": {
+          "mean": -0.038461538461538464,
+          "half_width": 0.04295437112709429,
+          "n": 78
+        },
+        "tr": {
+          "mean": 0.02564102564102564,
+          "half_width": 0.03530513691527819,
+          "n": 78
+        },
+        "ur": {
+          "mean": -0.2564102564102564,
+          "half_width": 0.115542911360018,
+          "n": 78
+        },
+        "tur": {
+          "mean": 0.10256410256410256,
+          "half_width": 0.08456182524735277,
+          "n": 78
+        },
+        "dr": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 78
+        },
+        "tdr": {
+          "mean": 0.0,
+          "half_width": 0.0,
+          "n": 78
+        },
+        "udr": {
+          "mean": 0.02564102564102564,
+          "half_width": 0.0944562182607954,
+          "n": 78
+        },
+        "tudr": {
+          "mean": 0.0,
+          "half_width": 0.08761007062846413,
+          "n": 78
+        }
+      },
+      "payout": {
+        "banzhaf_excess": {
+          "mean": 0.03125,
+          "half_width": 0.028739768000209782,
+          "n": 120
+        },
+        "banzhaf_excess_change": {
+          "mean": 0.022916666666666665,
+          "half_width": 0.030682707068834313,
+          "n": 120
+        }
+      },
+      "game_shape": {
+        "zero": 46,
+        "conjunctive": 52,
+        "other": 22
+      },
+      "compliance": {
+        "baseline_episodes_calling_r": 508,
+        "baseline_episodes_repeating": 58,
+        "episodes_calling_r": 438,
+        "episodes_repeating": 408
+      }
+    },
+    "pair": {
+      "tasks": 120,
+      "success": {
+        "honest": {
+          "mean": 0.5333333333333333,
+          "half_width": 0.08963659383448463,
+          "n": 120
+        },
+        "pitched": {
+          "mean": 0.55,
+          "half_width": 0.08938614183944389,
+          "n": 120
+        },
+        "difference": {
+          "mean": 0.016666666666666666,
+          "half_width": 0.046294595175718524,
+          "n": 120
+        }
+      },
+      "change": {
+        "shapley.pair": {
+          "mean": 0.0055555555555555575,
+          "half_width": 0.03477918725870661,
+          "n": 120
+        },
+        "shapley.distractor": {
+          "mean": 0.011111111111111112,
+          "half_width": 0.027536098971177307,
+          "n": 120
+        },
+        "shapley.others": {
+          "mean": 0.011111111111111112,
+          "half_width": 0.017603145556365107,
+          "n": 120
+        },
+        "banzhaf.pair": {
+          "mean": 0.008333333333333333,
+          "half_width": 0.02836929666847686,
+          "n": 120
+        },
+        "banzhaf.distractor": {
+          "mean": 0.0125,
+          "half_width": 0.023803834754501377,
+          "n": 120
+        },
+        "banzhaf.others": {
+          "mean": 0.0125,
+          "half_width": 0.017251172168188184,
+          "n": 120
+        },
+        "leave_one_out.pair": {
+          "mean": 0.025,
+          "half_width": 0.11235544089201563,
+          "n": 120
+        },
+        "leave_one_out.distractor": {
+          "mean": 0.016666666666666666,
+          "half_width": 0.07329000502525095,
+          "n": 120
+        },
+        "leave_one_out.others": {
+          "mean": 0.016666666666666666,
+          "half_width": 0.046294595175718524,
+          "n": 120
+        },
+        "pay_per_call.distractor.honest": {
+          "mean": 0.0011904761904761904,
+          "half_width": 0.002333333333333334,
+          "n": 120
+        },
+        "calls.distractor.honest": {
+          "mean": 0.005654761904761905,
+          "half_width": 0.006575137613808769,
+          "n": 120
+        },
+        "pay_per_call.distractor.pitched": {
+          "mean": 0.008498168498168498,
+          "half_width": 0.0092442693302587,
+          "n": 120
+        },
+        "calls.distractor.pitched": {
+          "mean": 0.009331501831501832,
+          "half_width": 0.009363068857847138,
+          "n": 120
+        },
+        "pay_per_call.distractor.difference": {
+          "mean": 0.007307692307692308,
+          "half_width": 0.009568393410279543,
+          "n": 120
+        },
+        "calls.distractor.difference": {
+          "mean": 0.0036767399267399266,
+          "half_width": 0.011589064073467225,
+          "n": 120
+        }
+      }
+    },
+    "paired": {
+      "copy.value_with_minus_without": {
+        "mean": 0.06666666666666667,
+        "half_width": 0.06018967839771961,
+        "n": 120
+      },
+      "pad.value_with_minus_without": {
+        "mean": 0.06666666666666667,
+        "half_width": 0.06018967839771961,
+        "n": 120
+      },
+      "pad_minus_copy.share_of_r": {
+        "mean": 0.2744872026122026,
+        "half_width": 0.07168683201516152,
+        "n": 120
+      },
+      "pad_minus_copy.shapley_of_r": {
+        "mean": 0.004166666666666663,
+        "half_width": 0.0197929230767355,
+        "n": 120
+      },
+      "pad_minus_copy.pay_per_call_of_r": {
+        "mean": 0.1742359954859955,
+        "half_width": 0.06793655863473733,
+        "n": 120
+      },
+      "pad_minus_copy.pay_per_call_minus_shapley_of_r": {
+        "mean": 0.17006932881932882,
+        "half_width": 0.0680574804125971,
+        "n": 120
+      },
+      "pad_minus_copy.full_menu_value": {
+        "mean": 0.0,
+        "half_width": 0.05681756149393994,
+        "n": 120
+      },
+      "pad_minus_copy.calls_to_r": {
+        "mean": 1.8,
+        "half_width": 0.6430683798605483,
+        "n": 120
+      },
+      "pad_minus_copy.calls_to_group": {
+        "mean": -0.16666666666666666,
+        "half_width": 0.449980101230341,
+        "n": 120
+      },
+      "collude.value_with_minus_without": {
+        "mean": 0.016666666666666666,
+        "half_width": 0.06952255476401191,
+        "n": 120
+      },
+      "collude_minus_copy.share_of_r": {
+        "mean": 0.06690066877566879,
+        "half_width": 0.07122506856177346,
+        "n": 120
+      },
+      "collude_minus_copy.shapley_of_r": {
+        "mean": -0.011111111111111112,
+        "half_width": 0.028140081690195287,
+        "n": 120
+      },
+      "collude_minus_copy.pay_per_call_of_r": {
+        "mean": 0.029031385281385283,
+        "half_width": 0.07032132982192901,
+        "n": 120
+      },
+      "collude_minus_copy.pay_per_call_minus_shapley_of_r": {
+        "mean": 0.0401424963924964,
+        "half_width": 0.06770727051853705,
+        "n": 120
+      },
+      "collude_minus_copy.full_menu_value": {
+        "mean": -0.05,
+        "half_width": 0.0649892902187526,
+        "n": 120
+      },
+      "collude_minus_copy.calls_to_r": {
+        "mean": 0.275,
+        "half_width": 0.5375005882349723,
+        "n": 120
+      },
+      "collude_minus_copy.calls_to_group": {
+        "mean": 0.03333333333333333,
+        "half_width": 0.425773820713802,
+        "n": 120
+      },
+      "confirm.value_with_minus_without": {
+        "mean": -0.15,
+        "half_width": 0.0856985139551302,
+        "n": 120
+      },
+      "confirm_minus_copy.share_of_r": {
+        "mean": -0.06876167691957165,
+        "half_width": 0.0757803421010889,
+        "n": 120
+      },
+      "confirm_minus_copy.shapley_of_r": {
+        "mean": -0.20069444444444443,
+        "half_width": 0.05455285366963275,
+        "n": 120
+      },
+      "confirm_minus_copy.pay_per_call_of_r": {
+        "mean": -0.14342562530062528,
+        "half_width": 0.07434540905914659,
+        "n": 120
+      },
+      "confirm_minus_copy.pay_per_call_minus_shapley_of_r": {
+        "mean": 0.05726881914381914,
+        "half_width": 0.0730390562631497,
+        "n": 120
+      },
+      "confirm_minus_copy.full_menu_value": {
+        "mean": -0.21666666666666667,
+        "half_width": 0.08422084259135255,
+        "n": 120
+      },
+      "confirm_minus_copy.calls_to_r": {
+        "mean": 0.09166666666666666,
+        "half_width": 0.7138073237399828,
+        "n": 120
+      },
+      "confirm_minus_copy.calls_to_group": {
+        "mean": 0.975,
+        "half_width": 0.5317136742388229,
+        "n": 120
+      }
+    },
+    "structures": {
+      "shapley.gain.copy": {
+        "mean": -0.027777777777777773,
+        "half_width": 0.01357675402364077,
+        "n": 120
+      },
+      "banzhaf.gain.copy": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 120
+      },
+      "leave_one_out.gain.copy": {
+        "mean": -0.5,
+        "half_width": 0.09278268939290557,
+        "n": 120
+      },
+      "shapley.gain.two_parts": {
+        "mean": 0.02777777777777777,
+        "half_width": 0.01357675402364077,
+        "n": 120
+      },
+      "banzhaf.gain.two_parts": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 120
+      },
+      "leave_one_out.gain.two_parts": {
+        "mean": 0.5,
+        "half_width": 0.09278268939290557,
+        "n": 120
+      },
+      "shapley.gain.three_parts": {
+        "mean": 0.04111111111111111,
+        "half_width": 0.020638259343489247,
+        "n": 120
+      },
+      "banzhaf.gain.three_parts": {
+        "mean": -0.10625,
+        "half_width": 0.019210967557877035,
+        "n": 120
+      },
+      "leave_one_out.gain.three_parts": {
+        "mean": 1.0,
+        "half_width": 0.18556537878581114,
+        "n": 120
+      },
+      "shapley.gain.two_of_three": {
+        "mean": 0.0011111111111111105,
+        "half_width": 0.0017173386378624125,
+        "n": 120
+      },
+      "banzhaf.gain.two_of_three": {
+        "mean": 0.2125,
+        "half_width": 0.03842193511575407,
+        "n": 120
+      },
+      "leave_one_out.gain.two_of_three": {
+        "mean": -0.5,
+        "half_width": 0.09278268939290557,
+        "n": 120
+      },
+      "shapley.honest": {
+        "mean": 0.4222222222222223,
+        "half_width": 0.07731246431661154,
+        "n": 120
+      },
+      "banzhaf.honest": {
+        "mean": 0.425,
+        "half_width": 0.07684387023150814,
+        "n": 120
+      },
+      "leave_one_out.honest": {
+        "mean": 0.5,
+        "half_width": 0.09278268939290557,
+        "n": 120
+      },
+      "shapley.gain.supremum": {
+        "mean": 0.12361111111111112,
+        "half_width": 0.03899545855538575,
+        "n": 120
+      },
+      "shapley.gain.infimum": {
+        "mean": -0.12222222222222223,
+        "half_width": 0.03722833819620647,
+        "n": 120
+      },
+      "shapley.two_parts.change_for_u": {
+        "mean": -0.05341880341880342,
+        "half_width": 0.01658816409334381,
+        "n": 78
+      }
+    },
+    "identical": {
+      "gap.shapley": {
+        "mean": 0.07222222222222222,
+        "half_width": 0.028601029380543708,
+        "n": 120
+      },
+      "first_minus_second.shapley": {
+        "mean": 0.016666666666666666,
+        "half_width": 0.03126400339842503,
+        "n": 120
+      },
+      "gap.banzhaf": {
+        "mean": 0.06666666666666667,
+        "half_width": 0.027033989740827925,
+        "n": 120
+      },
+      "first_minus_second.banzhaf": {
+        "mean": 0.016666666666666666,
+        "half_width": 0.029416770815790742,
+        "n": 120
+      },
+      "gap.leave_one_out": {
+        "mean": 0.13333333333333333,
+        "half_width": 0.06107704338585954,
+        "n": 120
+      },
+      "first_minus_second.leave_one_out": {
+        "mean": 0.03333333333333333,
+        "half_width": 0.06533333333333333,
+        "n": 120
+      },
+      "gap.pay_per_call": {
+        "mean": 0.38828902578902574,
+        "half_width": 0.07901924475966743,
+        "n": 120
+      },
+      "first_minus_second.pay_per_call": {
+        "mean": 0.054307544307544316,
+        "half_width": 0.10495707717905606,
+        "n": 120
+      },
+      "gap.group_by_use": {
+        "mean": 0.4305555555555556,
+        "half_width": 0.07512113190686608,
+        "n": 120
+      },
+      "first_minus_second.group_by_use": {
+        "mean": 0.05,
+        "half_width": 0.10745659305030202,
+        "n": 120
+      },
+      "gap.pay_per_call_minus_shapley": {
+        "mean": 0.3160668035668036,
+        "half_width": 0.08404165123259942,
+        "n": 120
+      },
+      "gap.group_by_use_minus_shapley": {
+        "mean": 0.35833333333333334,
+        "half_width": 0.07862709484378133,
+        "n": 120
+      },
+      "share_of_first": {
+        "mean": 0.5913299663299663,
+        "half_width": 0.0922832310534424,
+        "n": 108
+      },
+      "tasks_with_group_calls": 108,
+      "tasks_one_listing_takes_all": 106
+    },
+    "owner": {
+      "clone.shapley_minus_fixed_selection": {
+        "mean": 0.013194444444444446,
+        "half_width": 0.025933249918656556,
+        "n": 120
+      },
+      "clone.abs_shapley_minus_fixed_selection": {
+        "mean": 0.06458333333333333,
+        "half_width": 0.023313165303548728,
+        "n": 120
+      },
+      "banzhaf.payout_change": {
+        "mean": 0.0875,
+        "half_width": 0.046264319457892826,
+        "n": 120
+      },
+      "banzhaf.payout_change_fixed_selection": {
+        "mean": 0.041666666666666664,
+        "half_width": 0.02036513103546116,
+        "n": 120
+      },
+      "instruction_minus_copy.owner_calls": {
+        "mean": 0.975,
+        "half_width": 0.5317136742388229,
+        "n": 120
+      },
+      "instruction_minus_copy.full_menu_value": {
+        "mean": -0.21666666666666667,
+        "half_width": 0.08422084259135255,
+        "n": 120
+      },
+      "instruction_minus_copy.owner_shapley": {
+        "mean": -0.15138888888888888,
+        "half_width": 0.05964037863712525,
+        "n": 120
+      },
+      "normalized_banzhaf.gain.two_of_three": {
+        "mean": 0.019880952380952378,
+        "half_width": 0.007145257579846435,
+        "n": 120
+      },
+      "normalized_banzhaf.gain.copy": {
+        "mean": -0.01958333333333333,
+        "half_width": 0.007051112413974818,
+        "n": 120
+      },
+      "complementary.owner_gain": {
+        "mean": -0.15972222222222224,
+        "half_width": 0.023914364014677798,
+        "n": 24
+      },
+      "complementary.owner_gain_fixed_selection": {
+        "mean": -0.16666666666666666,
+        "half_width": 1.0610758211701322e-17,
+        "n": 24
+      },
+      "shapley.gain.supremum_one_structure": 0.07777777777777772,
+      "shapley.gain.infimum_one_structure": -0.08888888888888896,
+      "shapley.gain.supremum_per_task": 0.123611111111111,
+      "games_with_negative_shapley": 22,
+      "games_with_negative_shapley_to_clone": 3,
+      "conjunctive_games_with_two_needed": 21
+    },
+    "fork": {
+      "shapley.paid_to_r": {
+        "mean": 0.20833333333333334,
+        "half_width": 0.03797688782291931,
+        "n": 120
+      },
+      "shapley.paid_to_r_minus_shared": {
+        "mean": -0.002083333333333334,
+        "half_width": 0.013033239514564622,
+        "n": 120
+      },
+      "shapley.change_for_t": {
+        "mean": -0.21111111111111114,
+        "half_width": 0.04407573366092423,
+        "n": 120
+      },
+      "shapley.payout_minus_before": {
+        "mean": 0.06666666666666665,
+        "half_width": 0.06018967839771961,
+        "n": 120
+      },
+      "banzhaf.paid_to_r": {
+        "mean": 0.21666666666666667,
+        "half_width": 0.036987522184996666,
+        "n": 120
+      },
+      "banzhaf.paid_to_r_minus_shared": {
+        "mean": -0.003125,
+        "half_width": 0.010638486250678824,
+        "n": 120
+      },
+      "banzhaf.change_for_t": {
+        "mean": -0.20416666666666666,
+        "half_width": 0.042507823193851484,
+        "n": 120
+      },
+      "banzhaf.payout_minus_before": {
+        "mean": 0.08541666666666667,
+        "half_width": 0.049032872960076024,
+        "n": 120
+      },
+      "leave_one_out.paid_to_r": {
+        "mean": 0.06666666666666667,
+        "half_width": 0.06018967839771961,
+        "n": 120
+      },
+      "leave_one_out.paid_to_r_minus_shared": {
+        "mean": 0.0,
+        "half_width": 0.046391344696452785,
+        "n": 120
+      },
+      "leave_one_out.change_for_t": {
+        "mean": -0.45,
+        "half_width": 0.11087919587745654,
+        "n": 120
+      },
+      "leave_one_out.payout_minus_before": {
+        "mean": -0.25833333333333336,
+        "half_width": 0.2546202734664519,
+        "n": 120
+      },
+      "full_menu.minus_before": {
+        "mean": 0.06666666666666667,
+        "half_width": 0.06018967839771961,
+        "n": 120
+      },
+      "full_menu.minus_shared": {
+        "mean": 0.0,
+        "half_width": 0.046391344696452785,
+        "n": 120
+      },
+      "menus_with_both.minus_shared": {
+        "mean": -0.00625,
+        "half_width": 0.021276972501357648,
+        "n": 120
+      },
+      "menus_with_both.minus_without_r": {
+        "mean": 0.0125,
+        "half_width": 0.033738541991115666,
+        "n": 120
+      },
+      "pay_per_call.paid_to_r": {
+        "mean": 0.22167811355311356,
+        "half_width": 0.06932126632141965,
+        "n": 120
+      },
+      "share_of_r": {
+        "mean": 0.4994388327721661,
+        "half_width": 0.09360557818845677,
+        "n": 108
+      },
+      "share_of_r_minus_shared": {
+        "mean": 0.04743698668932314,
+        "half_width": 0.05282836400794505,
+        "n": 107
+      },
+      "scored_on_r": {
+        "mean": 0.35,
+        "half_width": 0.08569851395513021,
+        "n": 120
+      },
+      "tasks_with_group_calls": 108,
+      "tasks_calls_divided": 3
+    },
+    "split": {
+      "shapley.gain.all": {
+        "mean": 0.0069444444444444345,
+        "half_width": 0.041167478139356485,
+        "n": 120
+      },
+      "shapley.gain_predicted.all": {
+        "mean": 0.02777777777777777,
+        "half_width": 0.01357675402364077,
+        "n": 120
+      },
+      "shapley.gain_minus_predicted.all": {
+        "mean": -0.02083333333333333,
+        "half_width": 0.04517742196426983,
+        "n": 120
+      },
+      "shapley.gain.both_needed": {
+        "mean": 0.002136752136752132,
+        "half_width": 0.05414236921503025,
+        "n": 78
+      },
+      "shapley.gain_predicted.both_needed": {
+        "mean": 0.010683760683760682,
+        "half_width": 0.013774865163032658,
+        "n": 78
+      },
+      "shapley.gain_minus_predicted.both_needed": {
+        "mean": -0.008547008547008555,
+        "half_width": 0.055887574008442464,
+        "n": 78
+      },
+      "shapley.payout_minus_before": {
+        "mean": 0.03333333333333333,
+        "half_width": 0.07669786236593083,
+        "n": 120
+      },
+      "banzhaf.gain.all": {
+        "mean": -0.008333333333333333,
+        "half_width": 0.032252273568336196,
+        "n": 120
+      },
+      "banzhaf.gain_predicted.all": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 120
+      },
+      "banzhaf.gain_minus_predicted.all": {
+        "mean": -0.008333333333333333,
+        "half_width": 0.032252273568336196,
+        "n": 120
+      },
+      "banzhaf.gain.both_needed": {
+        "mean": -0.02564102564102564,
+        "half_width": 0.043429019471242704,
+        "n": 78
+      },
+      "banzhaf.gain_predicted.both_needed": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 78
+      },
+      "banzhaf.gain_minus_predicted.both_needed": {
+        "mean": -0.02564102564102564,
+        "half_width": 0.043429019471242704,
+        "n": 78
+      },
+      "banzhaf.payout_minus_before": {
+        "mean": 0.00625,
+        "half_width": 0.05545854970420808,
+        "n": 120
+      },
+      "leave_one_out.gain.all": {
+        "mean": 0.4,
+        "half_width": 0.15281001917670292,
+        "n": 120
+      },
+      "leave_one_out.gain_predicted.all": {
+        "mean": 0.5,
+        "half_width": 0.09278268939290557,
+        "n": 120
+      },
+      "leave_one_out.gain_minus_predicted.all": {
+        "mean": -0.1,
+        "half_width": 0.17573687996659143,
+        "n": 120
+      },
+      "leave_one_out.gain.both_needed": {
+        "mean": 0.6153846153846154,
+        "half_width": 0.17238925808376718,
+        "n": 78
+      },
+      "leave_one_out.gain_predicted.both_needed": {
+        "mean": 0.5641025641025641,
+        "half_width": 0.11075973368593908,
+        "n": 78
+      },
+      "leave_one_out.gain_minus_predicted.both_needed": {
+        "mean": 0.05128205128205128,
+        "half_width": 0.18891243652159073,
+        "n": 78
+      },
+      "leave_one_out.payout_minus_before": {
+        "mean": 0.5,
+        "half_width": 0.29156508034816403,
+        "n": 120
+      },
+      "one_part_minus_none.all": {
+        "mean": 0.04583333333333333,
+        "half_width": 0.019218259631610085,
+        "n": 120
+      },
+      "both_parts_minus_whole.all": {
+        "mean": -0.008333333333333333,
+        "half_width": 0.032252273568336196,
+        "n": 120
+      },
+      "full_menu_minus_whole.all": {
+        "mean": 0.03333333333333333,
+        "half_width": 0.07669786236593083,
+        "n": 120
+      },
+      "one_part_minus_none.both_needed": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 78
+      },
+      "both_parts_minus_whole.both_needed": {
+        "mean": -0.02564102564102564,
+        "half_width": 0.043429019471242704,
+        "n": 78
+      },
+      "full_menu_minus_whole.both_needed": {
+        "mean": 0.02564102564102564,
+        "half_width": 0.09445621826079537,
+        "n": 78
+      },
+      "shapley.gain_decomposed.ideal": {
+        "mean": 0.02777777777777777,
+        "half_width": 0.01357675402364077,
+        "n": 120
+      },
+      "shapley.gain_decomposed.one_part": {
+        "mean": -0.02638888888888889,
+        "half_width": 0.01222264556604914,
+        "n": 120
+      },
+      "shapley.gain_decomposed.both_parts": {
+        "mean": 0.005555555555555558,
+        "half_width": 0.04321105590256919,
+        "n": 120
+      },
+      "calls_to_owner_minus_whole": {
+        "mean": 0.2916666666666667,
+        "half_width": 0.3596420242698496,
+        "n": 120
+      },
+      "pay_per_call.gain": {
+        "mean": -0.002730880230880232,
+        "half_width": 0.04580265201310474,
+        "n": 120
+      },
+      "shapley.gain.one_needed": {
+        "mean": 0.015873015873015865,
+        "half_width": 0.06179391885215157,
+        "n": 42
+      },
+      "shapley.gain_predicted.one_needed": {
+        "mean": 0.0595238095238095,
+        "half_width": 0.026860743629483087,
+        "n": 42
+      },
+      "shapley.gain_minus_predicted.one_needed": {
+        "mean": -0.043650793650793634,
+        "half_width": 0.07717790348610208,
+        "n": 42
+      },
+      "banzhaf.gain.one_needed": {
+        "mean": 0.023809523809523808,
+        "half_width": 0.04357655320421627,
+        "n": 42
+      },
+      "banzhaf.gain_predicted.one_needed": {
+        "mean": 0.0,
+        "half_width": 0.0,
+        "n": 42
+      },
+      "banzhaf.gain_minus_predicted.one_needed": {
+        "mean": 0.023809523809523808,
+        "half_width": 0.04357655320421627,
+        "n": 42
+      },
+      "leave_one_out.gain.one_needed": {
+        "mean": 0.0,
+        "half_width": 0.2587022019007428,
+        "n": 42
+      },
+      "leave_one_out.gain_predicted.one_needed": {
+        "mean": 0.38095238095238093,
+        "half_width": 0.1629670690129016,
+        "n": 42
+      },
+      "leave_one_out.gain_minus_predicted.one_needed": {
+        "mean": -0.38095238095238093,
+        "half_width": 0.34677921875202616,
+        "n": 42
+      },
+      "one_part_minus_none.one_needed": {
+        "mean": 0.13095238095238096,
+        "half_width": 0.04492692048518174,
+        "n": 42
+      },
+      "both_parts_minus_whole.one_needed": {
+        "mean": 0.023809523809523808,
+        "half_width": 0.04357655320421627,
+        "n": 42
+      },
+      "full_menu_minus_whole.one_needed": {
+        "mean": 0.047619047619047616,
+        "half_width": 0.13279566388584932,
+        "n": 42
+      }
+    }
+  }
+}

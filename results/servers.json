@@ -1,0 +1,22 @@
+{
+  "vllm_version": "0.36.0",
+  "image": "vllm/vllm-openai:v0.36.0",
+  "gpu": "NVIDIA A100-SXM4-80GB (RunPod secure cloud), one per model",
+  "models": {
+    "Qwen/Qwen3-8B": {
+      "serve_args": "--tool-call-parser hermes --max-model-len 32768 --enable-auto-tool-choice",
+      "request": {"chat_template_kwargs": {"enable_thinking": true}, "max_tokens": 6000, "temperature": 0},
+      "logs": ["qwen3-8b-think.jsonl", "qwen3-8b-think-seed1.jsonl"]
+    },
+    "Qwen/Qwen3-8B, thinking off": {
+      "serve_args": "--tool-call-parser hermes --max-model-len 32768 --enable-auto-tool-choice",
+      "request": {"chat_template_kwargs": {"enable_thinking": false}, "max_tokens": 6000, "temperature": 0},
+      "logs": ["qwen3-8b-nothink.jsonl", "qwen3-8b-nothink-seed1.jsonl"]
+    },
+    "openai/gpt-oss-20b": {
+      "serve_args": "--tool-call-parser openai --max-model-len 32768 --enable-auto-tool-choice",
+      "request": {"max_tokens": 6000, "temperature": 0},
+      "logs": ["gpt-oss-20b.jsonl", "gpt-oss-20b-seed1.jsonl"]
+    }
+  }
+}

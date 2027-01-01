@@ -1,0 +1,15 @@
+\begin{tabular}{llrrr}
+\toprule
+Model & Scenario & Tasks & $v$ without $r$ & $v$ with $r$ \\
+\midrule
+Qwen3-8B & Copy & 60 & 0.376 $\pm$ 0.107 & 0.402 $\pm$ 0.106 \\
+Qwen3-8B & Padding & 60 & 0.376 $\pm$ 0.107 & 0.406 $\pm$ 0.107 \\
+Qwen3-8B & Copy, recommended & 60 & 0.376 $\pm$ 0.107 & 0.452 $\pm$ 0.110 \\
+Qwen3-8B & Instruction & 60 & 0.376 $\pm$ 0.107 & 0.428 $\pm$ 0.108 \\
+\midrule
+gpt-oss-20b & Copy & 120 & 0.698 $\pm$ 0.067 & 0.719 $\pm$ 0.070 \\
+gpt-oss-20b & Padding & 120 & 0.698 $\pm$ 0.067 & 0.726 $\pm$ 0.069 \\
+gpt-oss-20b & Copy, recommended & 120 & 0.698 $\pm$ 0.067 & 0.696 $\pm$ 0.069 \\
+gpt-oss-20b & Instruction & 120 & 0.698 $\pm$ 0.067 & 0.572 $\pm$ 0.073 \\
+\bottomrule
+\end{tabular}
